@@ -1,0 +1,85 @@
+{
+  "dataset_rows": 3535,
+  "train_rows": 2828,
+  "test_rows": 707,
+  "delayed_rate_pct": 47.95,
+  "best_model_name": "Random Forest",
+  "logistic_regression": {
+    "model_name": "Logistic Regression",
+    "accuracy": 0.7072,
+    "precision": 0.6941,
+    "recall": 0.6962,
+    "f1_score": 0.6951,
+    "roc_auc": 0.7805,
+    "confusion_matrix": [
+      [
+        264,
+        104
+      ],
+      [
+        103,
+        236
+      ]
+    ]
+  },
+  "random_forest": {
+    "model_name": "Random Forest",
+    "accuracy": 0.7143,
+    "precision": 0.7009,
+    "recall": 0.705,
+    "f1_score": 0.7029,
+    "roc_auc": 0.7764,
+    "confusion_matrix": [
+      [
+        266,
+        102
+      ],
+      [
+        100,
+        239
+      ]
+    ]
+  },
+  "top_features": [
+    {
+      "feature": "weather_condition_Clear",
+      "importance": 0.14552443297416182
+    },
+    {
+      "feature": "supplier_reliability",
+      "importance": 0.13208405165173653
+    },
+    {
+      "feature": "shipping_distance",
+      "importance": 0.10540667872958018
+    },
+    {
+      "feature": "stock_to_order_ratio",
+      "importance": 0.0990297523722763
+    },
+    {
+      "feature": "warehouse_stock",
+      "importance": 0.07371433110678793
+    },
+    {
+      "feature": "unit_price",
+      "importance": 0.07362084461904139
+    },
+    {
+      "feature": "order_quantity",
+      "importance": 0.07057276905733682
+    },
+    {
+      "feature": "planned_lead_days",
+      "importance": 0.047353043405424365
+    },
+    {
+      "feature": "weather_condition_Storm",
+      "importance": 0.04718041996883574
+    },
+    {
+      "feature": "order_month",
+      "importance": 0.044054566126633256
+    }
+  ]
+}

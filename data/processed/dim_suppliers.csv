@@ -1,0 +1,19 @@
+supplier_id,supplier_name,total_orders,total_purchase_value,avg_reliability,delayed_orders,avg_delay_days,on_time_orders,on_time_rate_pct
+SUP-001,Apex Industrial Components Pvt Ltd,200,75677901.0,0.94,87,1.44,113,56.5
+SUP-002,BlueLine Logistics & Hardware,178,69686342.62,0.89,75,1.46,103,57.87
+SUP-003,Coastal Packaging Solutions,193,59149054.85,0.822,99,1.97,94,48.7
+SUP-004,Zenith Electricals & Sensors,217,84822829.61,0.908,85,1.25,132,60.83
+SUP-005,Deccan Fasteners & Metals,188,62887611.53,0.742,100,1.85,88,46.81
+SUP-006,Metro Polymer Supplies,201,65664161.46,0.858,87,1.44,114,56.72
+SUP-007,NorthStar Cold Chain Tech,204,72357389.6,0.675,142,2.44,62,30.39
+SUP-008,GreenLeaf Raw Materials,221,86240209.26,0.948,73,1.06,148,66.97
+SUP-009,Eastern Steel & Alloys,216,76673923.38,0.769,105,1.61,111,51.39
+SUP-010,Western Precision Tools,200,81175435.65,0.879,82,1.42,118,59.0
+SUP-011,Surya Packaging & Cartons,182,73202512.03,0.799,95,1.85,87,47.8
+SUP-012,Horizon Warehouse Equipment,193,64481775.66,0.922,83,1.66,110,56.99
+SUP-013,Bharat Chemical Carriers,177,57189217.98,0.709,103,2.05,74,41.81
+SUP-014,Pioneer Automation Systems,178,64972773.09,0.899,77,1.54,101,56.74
+SUP-015,Kaveri Safety & Apparel,220,91791380.41,0.84,102,1.5,118,53.64
+SUP-016,Vindhya Cargo Connectors,187,69135022.14,0.652,117,2.26,70,37.43
+SUP-017,Summit Paper & Corrugation,187,68464616.87,0.792,104,2.0,83,44.39
+SUP-018,Trident Industrial Valves,193,68925319.33,0.87,79,1.38,114,59.07

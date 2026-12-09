@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Supply Chain & Inventory Analytics{% endblock %}</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%231e3a8a'/><text x='3' y='12' font-size='10' fill='white' font-family='sans-serif'>S</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="app-wrapper">
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar">
+    <div class="sidebar-brand d-flex justify-content-between align-items-center">
+      <div>
+        <h5><i class="bi bi-boxes me-2"></i>SC & Inventory</h5>
+        <small>Analytics & ML System</small>
+      </div>
+      <button class="btn btn-sm btn-outline-light d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarNavMenu" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+    <div class="collapse d-lg-flex flex-column flex-grow-1" id="sidebarNavMenu">
+      <nav class="nav flex-column mt-2">
+        <a class="nav-link {% if request.endpoint == 'dashboard' %}active{% endif %}" href="{{ url_for('dashboard') }}">
+          <i class="bi bi-speedometer2"></i> Dashboard
+        </a>
+        <a class="nav-link {% if request.endpoint == 'suppliers' %}active{% endif %}" href="{{ url_for('suppliers') }}">
+          <i class="bi bi-truck"></i> Suppliers
+        </a>
+        <a class="nav-link {% if request.endpoint == 'purchase_orders' %}active{% endif %}" href="{{ url_for('purchase_orders') }}">
+          <i class="bi bi-receipt"></i> Purchase Orders
+        </a>
+        <a class="nav-link {% if request.endpoint == 'inventory' %}active{% endif %}" href="{{ url_for('inventory') }}">
+          <i class="bi bi-box-seam"></i> Warehouse & Stock
+        </a>
+        <a class="nav-link {% if request.endpoint == 'deliveries' %}active{% endif %}" href="{{ url_for('deliveries') }}">
+          <i class="bi bi-geo-alt"></i> Dispatch & Delivery
+        </a>
+        <a class="nav-link {% if request.endpoint == 'reports' %}active{% endif %}" href="{{ url_for('reports') }}">
+          <i class="bi bi-bar-chart-line"></i> Reports & Exports
+        </a>
+        <a class="nav-link {% if request.endpoint == 'predict' %}active{% endif %}" href="{{ url_for('predict') }}">
+          <i class="bi bi-cpu"></i> Delay Prediction (ML)
+        </a>
+      </nav>
+      <div class="mt-auto p-3 border-top border-secondary-subtle small text-secondary">
+        <div>Signed in as: <strong class="text-white">{{ current_user or 'Guest' }}</strong></div>
+        <div class="text-capitalize">Role: {{ current_role or 'N/A' }}</div>
+        <a href="{{ url_for('logout') }}" class="btn btn-sm btn-outline-light mt-2 w-100">
+          <i class="bi bi-box-arrow-right me-1"></i> Logout
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content Area -->
+  <div class="main-content">
+    <header class="topbar">
+      <h5 class="mb-0 fw-semibold">{% block page_heading %}Dashboard{% endblock %}</h5>
+      <div class="text-muted small text-nowrap ms-2">
+        <i class="bi bi-calendar3 me-1"></i> {{ today_str }}
+      </div>
+    </header>
+
+    <main class="page-body">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, message in messages %}
+            <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+              {{ message }}
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

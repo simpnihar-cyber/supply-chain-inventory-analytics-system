@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+{% block title %}Dispatch & Delivery Tracking - Supply Chain Analytics{% endblock %}
+{% block page_heading %}Dispatch & Delivery Tracking{% endblock %}
+
+{% block content %}
+<div class="row g-3">
+  <!-- Dispatch Shipment Form (Compact Full-Width Card) -->
+  <div class="col-12">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <span>Dispatch New Shipment</span>
+        <button class="btn btn-sm btn-outline-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#dispatchCollapse" aria-expanded="true">
+          Toggle Form
+        </button>
+      </div>
+      <div class="collapse show" id="dispatchCollapse">
+        <div class="card-body">
+          <form method="POST" action="{{ url_for('dispatch_shipment') }}" class="row g-2">
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Purchase Order</label>
+              <select name="purchase_order_id" class="form-select form-select-sm" required>
+                <option value="">-- Select Pending/Approved PO --</option>
+                {% for po in dispatchable_pos %}
+                  <option value="{{ po.id }}">{{ po.po_number }} - {{ po.company_name }} (Exp: {{ po.expected_delivery_date }})</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label small fw-semibold">Dispatch Date</label>
+              <input type="date" name="dispatch_date" value="{{ today_str }}" class="form-control form-control-sm" required>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label small fw-semibold">Distance (km)</label>
+              <input type="number" step="0.1" min="1" name="shipping_distance_km" value="350" class="form-control form-control-sm" required>
+            </div>
+            <div class="col-md-1">
+              <label class="form-label small fw-semibold">Mode</label>
+              <select name="transportation_mode" class="form-select form-select-sm" required>
+                <option value="Road">Road</option>
+                <option value="Rail">Rail</option>
+                <option value="Air">Air</option>
+                <option value="Sea">Sea</option>
+              </select>
+            </div>
+            <div class="col-md-1">
+              <label class="form-label small fw-semibold">Weather</label>
+              <select name="weather_condition" class="form-select form-select-sm" required>
+                <option value="Clear">Clear</option>
+                <option value="Rain">Rain</option>
+                <option value="Fog">Fog</option>
+                <option value="Storm">Storm</option>
+              </select>
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+              <button type="submit" class="btn btn-primary btn-sm w-100" {% if not dispatchable_pos %}disabled{% endif %}>
+                Dispatch
+              </button>
+            </div>
+            {% if not dispatchable_pos %}
+            <div class="col-12">
+              <small class="text-muted">All existing POs have already been dispatched or delivered.</small>
+            </div>
+            {% endif %}
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shipment & Delivery History Table (Full Width) -->
+  <div class="col-12">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <span>Shipment & Delivery History</span>
+        <form method="GET" action="{{ url_for('deliveries') }}">
+          <select name="status" class="form-select form-select-sm" onchange="this.form.submit()">
+            <option value="">All Delivery Statuses</option>
+            {% for st in ['Pending', 'On Time', 'Delayed'] %}
+              <option value="{{ st }}" {% if status_filter == st %}selected{% endif %}>{{ st }}</option>
+            {% endfor %}
+          </select>
+        </form>
+      </div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-hover mb-0">
+            <thead>
+              <tr>
+                <th>Shipment</th>
+                <th>PO / Supplier</th>
+                <th>Transit Details</th>
+                <th>Expected vs Actual</th>
+                <th>Status</th>
+                <th>Action / Remarks</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for sh in shipments %}
+              <tr>
+                <td class="text-nowrap">
+                  <strong>{{ sh.shipment_code }}</strong><br>
+                  <small class="text-muted">Disp: {{ sh.dispatch_date }}</small>
+                </td>
+                <td>
+                  <div class="text-nowrap">{{ sh.po_number }}</div>
+                  <small class="text-muted">{{ sh.supplier_name }}</small>
+                </td>
+                <td class="text-nowrap">
+                  <small>{{ sh.transportation_mode }} ({{ sh.shipping_distance_km }} km)<br>Weather: {{ sh.weather_condition }}</small>
+                </td>
+                <td class="text-nowrap">
+                  <small>Exp: {{ sh.expected_delivery_date }}<br>Act: {{ sh.actual_delivery_date or 'In Transit' }}</small>
+                </td>
+                <td class="text-nowrap">
+                  {% if sh.delivery_status == 'On Time' %}
+                    <span class="badge bg-success">On Time</span>
+                  {% elif sh.delivery_status == 'Delayed' %}
+                    <span class="badge bg-danger">Delayed ({{ sh.delay_days }}d)</span>
+                  {% else %}
+                    <span class="badge bg-warning text-dark">Pending</span>
+                  {% endif %}
+                </td>
+                <td>
+                  {% if sh.delivery_status == 'Pending' %}
+                  <form method="POST" action="{{ url_for('complete_delivery', shipment_id=sh.shipment_id) }}" class="d-flex gap-1 align-items-center">
+                    <input type="date" name="actual_delivery_date" value="{{ today_str }}" class="form-control form-control-sm" style="width: 135px;" required>
+                    <button type="submit" class="btn btn-sm btn-success text-nowrap">Mark Delivered</button>
+                  </form>
+                  {% else %}
+                    <small class="text-muted">{{ sh.remarks }}</small>
+                  {% endif %}
+                </td>
+              </tr>
+              {% else %}
+              <tr><td colspan="6" class="text-center text-muted py-3">No shipments found.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

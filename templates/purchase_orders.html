@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% block title %}Purchase Orders - Supply Chain Analytics{% endblock %}
+{% block page_heading %}Purchase Order Management{% endblock %}
+
+{% block content %}
+<div class="row g-3">
+  <!-- Create Purchase Order Form (Compact Full-Width Card) -->
+  <div class="col-12">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <span>Create Purchase Order</span>
+        <button class="btn btn-sm btn-outline-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#createPOCollapse" aria-expanded="true">
+          Toggle Form
+        </button>
+      </div>
+      <div class="collapse show" id="createPOCollapse">
+        <div class="card-body">
+          <form method="POST" action="{{ url_for('add_purchase_order') }}" class="row g-2">
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Supplier</label>
+              <select name="supplier_id" class="form-select form-select-sm" required>
+                <option value="">-- Select Supplier --</option>
+                {% for s in suppliers %}
+                  <option value="{{ s.id }}">{{ s.supplier_code }} - {{ s.company_name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label class="form-label small fw-semibold">Product</label>
+              <select name="product_id" id="poProductSelect" class="form-select form-select-sm" required>
+                <option value="">-- Select Product --</option>
+                {% for p in products %}
+                  <option value="{{ p.id }}" data-price="{{ p.unit_price }}">{{ p.product_code }} - {{ p.name }} (Stock: {{ p.stock_quantity }})</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label small fw-semibold">Quantity</label>
+              <input type="number" min="1" name="quantity" id="poQuantity" value="10" class="form-control form-control-sm" required>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label small fw-semibold">Unit Price (INR)</label>
+              <input type="number" step="0.01" min="0.01" name="unit_price" id="poUnitPrice" value="0" class="form-control form-control-sm" required>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label small fw-semibold">Calculated Total Cost</label>
+              <input type="text" id="poTotalDisplay" class="form-control form-control-sm bg-light fw-bold" value="INR 0.00" readonly>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label small fw-semibold">Order Date</label>
+              <input type="date" name="order_date" value="{{ today_str }}" class="form-control form-control-sm" required>
+            </div>
+            <div class="col-md-2">
+              <label class="form-label small fw-semibold">Expected Delivery</label>
+              <input type="date" name="expected_delivery_date" value="{{ today_str }}" class="form-control form-control-sm" required>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label small fw-semibold">Notes</label>
+              <input type="text" name="notes" class="form-control form-control-sm" placeholder="Optional remarks">
+            </div>
+            <div class="col-md-2 d-flex align-items-end">
+              <button type="submit" class="btn btn-primary btn-sm w-100">Create Order</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Purchase Orders Table (Full Width) -->
+  <div class="col-12">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <span>Purchase Orders</span>
+        <form method="GET" action="{{ url_for('purchase_orders') }}" class="d-flex gap-2">
+          <select name="status" class="form-select form-select-sm" onchange="this.form.submit()">
+            <option value="">All Statuses</option>
+            {% for st in ['Pending', 'Approved', 'Dispatched', 'Delivered', 'Cancelled'] %}
+              <option value="{{ st }}" {% if status_filter == st %}selected{% endif %}>{{ st }}</option>
+            {% endfor %}
+          </select>
+        </form>
+      </div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-hover mb-0">
+            <thead>
+              <tr>
+                <th>PO #</th>
+                <th>Supplier & Items</th>
+                <th>Dates</th>
+                <th>Total (INR)</th>
+                <th>Status</th>
+                <th>Update Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for po in orders %}
+              <tr>
+                <td class="text-nowrap"><strong>{{ po.po_number }}</strong></td>
+                <td>
+                  <div class="fw-semibold">{{ po.supplier_name }}</div>
+                  <small class="text-muted">{{ po.items_summary or '-' }}</small>
+                </td>
+                <td class="text-nowrap">
+                  <small>Order: {{ po.order_date }}<br>Exp: {{ po.expected_delivery_date }}</small>
+                </td>
+                <td class="fw-semibold text-nowrap">{{ "{:,.2f}".format(po.total_amount) }}</td>
+                <td>
+                  <span class="badge {% if po.status == 'Delivered' %}bg-success{% elif po.status == 'Dispatched' %}bg-info text-dark{% elif po.status == 'Approved' %}bg-primary{% elif po.status == 'Cancelled' %}bg-secondary{% else %}bg-warning text-dark{% endif %}">
+                    {{ po.status }}
+                  </span>
+                </td>
+                <td>
+                  <form method="POST" action="{{ url_for('update_purchase_order_status', po_id=po.id) }}" class="d-flex gap-1">
+                    <select name="status" class="form-select form-select-sm" style="width: 120px;">
+                      {% for st in ['Pending', 'Approved', 'Dispatched', 'Delivered', 'Cancelled'] %}
+                        <option value="{{ st }}" {% if po.status == st %}selected{% endif %}>{{ st }}</option>
+                      {% endfor %}
+                    </select>
+                    <button type="submit" class="btn btn-sm btn-outline-primary">Save</button>
+                  </form>
+                </td>
+              </tr>
+              {% else %}
+              <tr><td colspan="6" class="text-center text-muted py-3">No purchase orders found.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

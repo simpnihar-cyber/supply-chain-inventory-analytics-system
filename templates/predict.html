@@ -1,0 +1,159 @@
+{% extends "base.html" %}
+{% block title %}ML Delivery Delay Prediction - Supply Chain Analytics{% endblock %}
+{% block page_heading %}Delivery Delay Prediction (Machine Learning){% endblock %}
+
+{% block content %}
+<div class="row g-3">
+  <!-- Prediction Input Form -->
+  <div class="col-lg-6">
+    <div class="card">
+      <div class="card-header">Enter Order & Dispatch Parameters</div>
+      <div class="card-body">
+        <form method="POST" action="{{ url_for('predict') }}" class="row g-2">
+          <div class="col-md-12">
+            <label class="form-label small fw-semibold">Optional: Pick Existing Supplier to Auto-Fill Reliability</label>
+            <select id="mlSupplierSelect" class="form-select form-select-sm">
+              <option value="">-- Custom / Manual Reliability --</option>
+              {% for s in suppliers %}
+                <option value="{{ s.id }}" data-reliability="{{ s.reliability_score }}">{{ s.supplier_code }} - {{ s.company_name }} ({{ "%.0f"|format(s.reliability_score * 100) }}%)</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold">Supplier Reliability (0.50 - 1.00)</label>
+            <input type="number" step="0.01" min="0.1" max="1.0" name="supplier_reliability" id="mlReliabilityInput" value="{{ form_data.supplier_reliability }}" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold">Product Category</label>
+            <select name="product_category" class="form-select form-select-sm" required>
+              {% for c in categories %}
+                <option value="{{ c }}" {% if form_data.product_category == c %}selected{% endif %}>{{ c }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label small fw-semibold">Order Quantity</label>
+            <input type="number" min="1" name="order_quantity" value="{{ form_data.order_quantity }}" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label small fw-semibold">Unit Price (INR)</label>
+            <input type="number" step="0.01" min="1" name="unit_price" value="{{ form_data.unit_price }}" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label small fw-semibold">Warehouse Stock</label>
+            <input type="number" min="0" name="warehouse_stock" value="{{ form_data.warehouse_stock }}" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold">Shipping Distance (km)</label>
+            <input type="number" step="1" min="1" name="shipping_distance" value="{{ form_data.shipping_distance }}" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold">Transportation Mode</label>
+            <select name="transportation_mode" class="form-select form-select-sm" required>
+              {% for m in modes %}
+                <option value="{{ m }}" {% if form_data.transportation_mode == m %}selected{% endif %}>{{ m }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label small fw-semibold">Weather Condition</label>
+            <select name="weather_condition" class="form-select form-select-sm" required>
+              {% for w in weathers %}
+                <option value="{{ w }}" {% if form_data.weather_condition == w %}selected{% endif %}>{{ w }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label small fw-semibold">Lead Days</label>
+            <input type="number" min="1" name="planned_lead_days" value="{{ form_data.planned_lead_days }}" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label small fw-semibold">Order Month</label>
+            <input type="number" min="1" max="12" name="order_month" value="{{ form_data.order_month }}" class="form-control form-control-sm" required>
+          </div>
+          <div class="col-12 mt-3">
+            <button type="submit" class="btn btn-primary w-100">Predict Delivery Status</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prediction Output + Model Evaluation Summary -->
+  <div class="col-lg-6">
+    <div class="card mb-3">
+      <div class="card-header">Prediction Output</div>
+      <div class="card-body">
+        {% if prediction %}
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+              <div class="text-muted small">Predicted Delivery Status</div>
+              <h3 class="fw-bold mb-0 {% if prediction.predicted_status == 'Delayed' %}text-danger{% else %}text-success{% endif %}">
+                {{ prediction.predicted_status }}
+              </h3>
+            </div>
+            <span class="badge fs-6 {% if prediction.risk_level == 'High Risk' %}bg-danger{% elif prediction.risk_level == 'Moderate Risk' %}bg-warning text-dark{% else %}bg-success{% endif %}">
+              {{ prediction.risk_level }}
+            </span>
+          </div>
+
+          <div class="mb-3">
+            <div class="d-flex justify-content-between small fw-semibold mb-1">
+              <span>Probability of Delay</span>
+              <span>{{ prediction.delay_probability_pct }}%</span>
+            </div>
+            <div class="progress" style="height: 18px;">
+              <div class="progress-bar {% if prediction.delay_probability_pct >= 65 %}bg-danger{% elif prediction.delay_probability_pct >= 35 %}bg-warning{% else %}bg-success{% endif %}"
+                   style="width: {{ prediction.delay_probability_pct }}%;">
+                {{ prediction.delay_probability_pct }}%
+              </div>
+            </div>
+          </div>
+
+          <div class="alert alert-light border mb-2">
+            <strong>Suggested Action:</strong><br>
+            {{ prediction.suggested_action }}
+          </div>
+          <small class="text-muted">Active Model: {{ prediction.model_used }} (Trained without post-delivery leakage features)</small>
+        {% else %}
+          <p class="text-muted mb-0">Fill out the order details on the left and click <strong>Predict Delivery Status</strong> to view the ML forecast, delay probability, and recommended action.</p>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if metrics %}
+    <div class="card">
+      <div class="card-header">Model Comparison (Held-Out Test Set: {{ metrics.test_rows }} records)</div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-sm mb-0">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Accuracy</th>
+                <th>Precision</th>
+                <th>Recall</th>
+                <th>F1-Score</th>
+                <th>ROC-AUC</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for m in [metrics.logistic_regression, metrics.random_forest] %}
+              <tr {% if m.model_name == metrics.best_model_name %}class="table-primary"{% endif %}>
+                <td class="fw-semibold">{{ m.model_name }}</td>
+                <td>{{ "%.1f"|format(m.accuracy * 100) }}%</td>
+                <td>{{ "%.1f"|format(m.precision * 100) }}%</td>
+                <td>{{ "%.1f"|format(m.recall * 100) }}%</td>
+                <td>{{ "%.1f"|format(m.f1_score * 100) }}%</td>
+                <td>{{ "%.3f"|format(m.roc_auc) }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

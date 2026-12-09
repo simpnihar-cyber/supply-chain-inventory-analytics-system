@@ -1,0 +1,73 @@
+// =========================================================================
+// Power BI DAX Measures - Supply Chain & Inventory Analytics System
+// Copy these measures into Power BI Desktop (Modeling -> New Measure)
+// =========================================================================
+
+// --- PAGE 1: Supply Chain Overview ---
+Total Suppliers = DISTINCTCOUNT(dim_suppliers[supplier_id])
+
+Total Purchase Orders = COUNTROWS(fact_orders_deliveries)
+
+Total Purchase Value = SUM(fact_orders_deliveries[order_value])
+
+Total Deliveries = COUNTROWS(fact_orders_deliveries)
+
+On Time Deliveries =
+CALCULATE(
+    COUNTROWS(fact_orders_deliveries),
+    fact_orders_deliveries[delivery_status] = "On Time"
+)
+
+Delayed Deliveries =
+CALCULATE(
+    COUNTROWS(fact_orders_deliveries),
+    fact_orders_deliveries[delivery_status] = "Delayed"
+)
+
+On-Time Delivery % =
+DIVIDE([On Time Deliveries], [Total Deliveries], 0)
+
+Delayed Delivery % =
+DIVIDE([Delayed Deliveries], [Total Deliveries], 0)
+
+// --- PAGE 2: Inventory Analytics ---
+Total Available Stock = SUM(dim_products[stock_quantity])
+
+Low Stock Product Count =
+CALCULATE(
+    COUNTROWS(dim_products),
+    dim_products[is_low_stock] = 1
+)
+
+Total Stock In = SUM(dim_products[total_stock_in])
+
+Total Stock Out = SUM(dim_products[total_stock_out])
+
+Total Inventory Value =
+SUMX(
+    dim_products,
+    dim_products[stock_quantity] * dim_products[unit_price]
+)
+
+// --- PAGE 3: Supplier Performance ---
+Average Supplier Reliability = AVERAGE(dim_suppliers[avg_reliability])
+
+Average Delivery Delay (Days) = AVERAGE(fact_orders_deliveries[delivery_delay_days])
+
+Supplier Delay Rate % =
+DIVIDE([Delayed Deliveries], [Total Deliveries], 0)
+
+// --- PAGE 4: Delivery & ML Analytics ---
+ML Predicted Delayed Count =
+CALCULATE(
+    COUNTROWS(ml_predictions_output),
+    ml_predictions_output[predicted_delivery_status] = "Delayed"
+)
+
+ML High Risk Orders =
+CALCULATE(
+    COUNTROWS(ml_predictions_output),
+    ml_predictions_output[risk_level] = "High Risk"
+)
+
+ML Average Delay Probability % = AVERAGE(ml_predictions_output[delay_probability_pct])

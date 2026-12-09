@@ -1,0 +1,21 @@
+product_id,product_name,product_category,unit_price,stock_quantity,min_stock_level,unit,total_stock_in,total_stock_out,is_low_stock
+PRD-001,Industrial Servo Motor 2HP,Electronics,14500.0,48,15,Units,48,0,0
+PRD-002,IoT Temperature Sensor,Electronics,1850.0,12,25,Units,12,0,1
+PRD-003,PLC Control Board v4,Electronics,9200.0,32,10,Units,32,0,0
+PRD-004,Corrugated Shipping Box (Large),Packaging,85.0,620,200,Boxes,620,0,0
+PRD-005,Heavy-Duty Stretch Wrap Roll,Packaging,420.0,18,40,Rolls,18,0,1
+PRD-006,Bubble Cushioning Roll 50m,Packaging,680.0,95,30,Rolls,95,0,0
+PRD-007,Stainless Steel Hex Bolt M12,Hardware,18.0,2400,500,Pieces,2400,0,0
+PRD-008,Hydraulic Pressure Valve,Hardware,3400.0,27,15,Units,27,0,0
+PRD-009,Ball Bearing SKF-6205,Hardware,540.0,14,30,Units,14,0,1
+PRD-010,Aluminum Extrusion Bar 2m,Raw Materials,1250.0,140,40,Bars,140,0,0
+PRD-011,HDPE Polymer Granules 25kg,Raw Materials,3100.0,65,20,Bags,65,0,0
+PRD-012,Copper Winding Wire 10kg,Raw Materials,7800.0,9,15,Coils,9,0,1
+PRD-013,Barcode Thermal Printer,Warehouse Gear,11200.0,22,8,Units,22,0,0
+PRD-014,Handheld RFID Scanner,Warehouse Gear,6900.0,35,10,Units,35,0,0
+PRD-015,Safety Helmet & Vest Kit,Safety,750.0,85,25,Kits,85,0,0
+PRD-016,PRD-016 (Raw Materials),Raw Materials,5619.72,260,25,Units,260,0,0
+PRD-017,PRD-017 (Warehouse Gear),Warehouse Gear,11301.07,496,25,Units,496,0,0
+PRD-018,PRD-018 (Warehouse Gear),Warehouse Gear,6952.96,314,25,Units,314,0,0
+PRD-019,PRD-019 (Warehouse Gear),Warehouse Gear,18568.7,466,25,Units,466,0,0
+PRD-020,PRD-020 (Safety),Safety,753.39,623,25,Units,623,0,0

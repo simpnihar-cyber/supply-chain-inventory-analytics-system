@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% block title %}Reports & Analytics - Supply Chain Analytics{% endblock %}
+{% block page_heading %}Reports & Analytics{% endblock %}
+
+{% block content %}
+<div class="d-flex flex-wrap gap-2 mb-3">
+  <a href="{{ url_for('export_report_csv', report_type='suppliers') }}" class="btn btn-sm btn-outline-primary">
+    <i class="bi bi-download me-1"></i> Export Supplier CSV
+  </a>
+  <a href="{{ url_for('export_report_csv', report_type='inventory') }}" class="btn btn-sm btn-outline-primary">
+    <i class="bi bi-download me-1"></i> Export Inventory CSV
+  </a>
+  <a href="{{ url_for('export_report_csv', report_type='purchase_orders') }}" class="btn btn-sm btn-outline-primary">
+    <i class="bi bi-download me-1"></i> Export Purchase Orders CSV
+  </a>
+  <a href="{{ url_for('export_report_csv', report_type='deliveries') }}" class="btn btn-sm btn-outline-primary">
+    <i class="bi bi-download me-1"></i> Export Delay Analysis CSV
+  </a>
+  <a href="{{ url_for('export_report_csv', report_type='monthly_trends') }}" class="btn btn-sm btn-outline-primary">
+    <i class="bi bi-download me-1"></i> Export Monthly Trends CSV
+  </a>
+</div>
+
+<div class="row g-3 align-items-start">
+  <!-- 1. Supplier Performance -->
+  <div class="col-lg-7">
+    <div class="card">
+      <div class="card-header">Supplier Performance Analysis</div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-sm table-hover mb-0">
+            <thead>
+              <tr>
+                <th>Supplier</th>
+                <th>Orders</th>
+                <th>Total Spend</th>
+                <th>On-Time / Delayed</th>
+                <th>Avg Delay</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for r in suppliers %}
+              <tr>
+                <td>{{ r.company_name }}</td>
+                <td>{{ r.total_orders }}</td>
+                <td class="text-nowrap">INR {{ "{:,.2f}".format(r.total_order_value) }}</td>
+                <td class="text-nowrap">{{ r.on_time_deliveries or 0 }} / {{ r.delayed_deliveries or 0 }}</td>
+                <td class="text-nowrap">{{ r.avg_delay_days }} d</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Delivery Delay Analysis by Mode -->
+  <div class="col-lg-5">
+    <div class="card">
+      <div class="card-header">Delivery Delay Analysis (By Transport Mode)</div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-sm table-hover mb-0">
+            <thead>
+              <tr>
+                <th>Mode</th>
+                <th>Completed Shipments</th>
+                <th>Delayed Count</th>
+                <th>Avg Delay (Days)</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for d in deliveries %}
+              <tr>
+                <td class="fw-semibold">{{ d.transportation_mode }}</td>
+                <td>{{ d.total_shipments }}</td>
+                <td><span class="badge bg-danger">{{ d.delayed_count }}</span></td>
+                <td>{{ d.avg_delay_days }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Inventory Valuation & Health -->
+  <div class="col-lg-7">
+    <div class="card h-100">
+      <div class="card-header">Inventory Valuation & Stock Status</div>
+      <div class="card-body p-0">
+        <div class="table-responsive" style="max-height: 360px;">
+          <table class="table table-sm table-hover mb-0">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Stock</th>
+                <th>Value (INR)</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for i in inventory %}
+              <tr>
+                <td><code>{{ i.product_code }}</code></td>
+                <td>{{ i.name }}</td>
+                <td>{{ i.category }}</td>
+                <td>{{ i.stock_quantity }}</td>
+                <td>{{ "{:,.2f}".format(i.stock_value) }}</td>
+                <td>
+                  <span class="badge {% if i.stock_status == 'Low Stock' %}bg-danger{% else %}bg-success{% endif %}">{{ i.stock_status }}</span>
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Monthly Purchasing Trends -->
+  <div class="col-lg-5">
+    <div class="card h-100">
+      <div class="card-header">Monthly Purchasing Trends</div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-sm table-hover mb-0">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th>Orders</th>
+                <th>Total Spend (INR)</th>
+                <th>Delayed</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for m in monthly_trends %}
+              <tr>
+                <td><strong>{{ m.month }}</strong></td>
+                <td>{{ m.total_orders }}</td>
+                <td>{{ "{:,.2f}".format(m.total_spend) }}</td>
+                <td>{{ m.delayed_orders or 0 }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,708 @@
+record_id,supplier_id,product_id,product_category,transportation_mode,weather_condition,shipping_distance,supplier_reliability,actual_delivery_status,predicted_delivery_status,delay_probability_pct,risk_level,model_used
+SIM-00582,SUP-003,PRD-004,Electronics,Rail,Fog,1126.8,0.861,Delayed,Delayed,58.34,Medium Risk,Random Forest
+SIM-01524,SUP-013,PRD-018,Warehouse Gear,Air,Clear,655.6,0.668,Delayed,Delayed,57.19,Medium Risk,Random Forest
+SIM-00503,SUP-002,PRD-001,Electronics,Road,Fog,362.3,0.867,On Time,Delayed,52.76,Medium Risk,Random Forest
+SIM-01638,SUP-008,PRD-020,Safety,Road,Clear,258.3,0.974,Delayed,On Time,24.66,Low Risk,Random Forest
+SIM-02575,SUP-004,PRD-006,Packaging,Road,Clear,1040.1,0.899,Delayed,On Time,36.21,Medium Risk,Random Forest
+SIM-01206,SUP-004,PRD-016,Raw Materials,Road,Clear,525.5,0.91,On Time,On Time,28.28,Low Risk,Random Forest
+SIM-01118,SUP-016,PRD-004,Electronics,Air,Clear,1489.9,0.608,On Time,On Time,41.43,Medium Risk,Random Forest
+SIM-02005,SUP-003,PRD-017,Warehouse Gear,Sea,Clear,2652.7,0.81,Delayed,On Time,46.09,Medium Risk,Random Forest
+SIM-02566,SUP-011,PRD-005,Packaging,Road,Fog,1147.0,0.76,Delayed,Delayed,81.76,High Risk,Random Forest
+SIM-00792,SUP-004,PRD-001,Electronics,Road,Rain,546.0,0.927,Delayed,On Time,36.8,Medium Risk,Random Forest
+SIM-01569,SUP-003,PRD-019,Warehouse Gear,Rail,Fog,1329.9,0.898,On Time,Delayed,58.32,Medium Risk,Random Forest
+SIM-00322,SUP-016,PRD-015,Raw Materials,Road,Fog,1268.3,0.626,Delayed,Delayed,87.42,High Risk,Random Forest
+SIM-02972,SUP-010,PRD-001,Electronics,Air,Fog,1785.7,0.841,Delayed,On Time,45.04,Medium Risk,Random Forest
+SIM-00109,SUP-017,PRD-020,Safety,Road,Clear,1085.3,0.753,Delayed,On Time,41.87,Medium Risk,Random Forest
+SIM-02225,SUP-008,PRD-007,Packaging,Air,Clear,478.4,0.963,On Time,On Time,34.04,Low Risk,Random Forest
+SIM-03381,SUP-010,PRD-012,Hardware,Road,Rain,92.5,0.929,Delayed,Delayed,57.83,Medium Risk,Random Forest
+SIM-02914,SUP-002,PRD-016,Raw Materials,Air,Clear,2081.2,0.849,On Time,On Time,27.86,Low Risk,Random Forest
+SIM-01100,SUP-015,PRD-016,Raw Materials,Road,Storm,660.6,0.868,On Time,Delayed,65.01,High Risk,Random Forest
+SIM-02754,SUP-018,PRD-018,Warehouse Gear,Rail,Clear,1201.3,0.855,On Time,On Time,27.68,Low Risk,Random Forest
+SIM-01491,SUP-007,PRD-017,Warehouse Gear,Road,Rain,646.6,0.705,Delayed,Delayed,58.18,Medium Risk,Random Forest
+SIM-02982,SUP-009,PRD-014,Raw Materials,Sea,Clear,1386.3,0.768,On Time,Delayed,57.58,Medium Risk,Random Forest
+SIM-03135,SUP-001,PRD-012,Hardware,Road,Clear,1405.4,0.941,On Time,On Time,37.0,Medium Risk,Random Forest
+SIM-02209,SUP-002,PRD-007,Packaging,Sea,Clear,2370.6,0.903,On Time,Delayed,51.51,Medium Risk,Random Forest
+SIM-02513,SUP-009,PRD-017,Warehouse Gear,Road,Clear,334.1,0.788,On Time,On Time,31.4,Low Risk,Random Forest
+SIM-01256,SUP-008,PRD-010,Hardware,Air,Clear,1519.6,0.952,On Time,On Time,17.89,Low Risk,Random Forest
+SIM-01182,SUP-008,PRD-010,Hardware,Road,Clear,459.8,0.99,On Time,On Time,26.62,Low Risk,Random Forest
+SIM-01588,SUP-003,PRD-018,Warehouse Gear,Rail,Fog,1367.9,0.819,Delayed,Delayed,83.65,High Risk,Random Forest
+SIM-01949,SUP-003,PRD-019,Warehouse Gear,Rail,Clear,1195.6,0.782,On Time,On Time,41.07,Medium Risk,Random Forest
+SIM-02653,SUP-013,PRD-017,Warehouse Gear,Rail,Clear,1485.8,0.733,On Time,On Time,40.54,Medium Risk,Random Forest
+SIM-02868,SUP-015,PRD-011,Hardware,Road,Clear,1204.3,0.892,On Time,On Time,41.27,Medium Risk,Random Forest
+SIM-03338,SUP-017,PRD-003,Electronics,Road,Clear,875.0,0.838,On Time,On Time,26.11,Low Risk,Random Forest
+SIM-00644,SUP-015,PRD-017,Warehouse Gear,Rail,Rain,529.5,0.805,Delayed,On Time,47.17,Medium Risk,Random Forest
+SIM-01455,SUP-006,PRD-013,Raw Materials,Sea,Clear,2039.8,0.841,Delayed,Delayed,51.57,Medium Risk,Random Forest
+SIM-03179,SUP-001,PRD-002,Electronics,Road,Clear,693.3,0.969,On Time,On Time,22.06,Low Risk,Random Forest
+SIM-00666,SUP-013,PRD-015,Raw Materials,Road,Clear,870.9,0.724,On Time,On Time,38.76,Medium Risk,Random Forest
+SIM-00808,SUP-003,PRD-007,Packaging,Air,Clear,1328.6,0.844,On Time,On Time,36.57,Medium Risk,Random Forest
+SIM-02232,SUP-007,PRD-018,Warehouse Gear,Road,Rain,712.3,0.651,Delayed,Delayed,62.84,Medium Risk,Random Forest
+SIM-01743,SUP-003,PRD-013,Raw Materials,Rail,Rain,1024.5,0.895,Delayed,On Time,46.26,Medium Risk,Random Forest
+SIM-00558,SUP-010,PRD-008,Packaging,Rail,Clear,838.4,0.874,On Time,On Time,28.99,Low Risk,Random Forest
+SIM-00923,SUP-017,PRD-010,Hardware,Road,Rain,1377.5,0.791,Delayed,Delayed,65.43,High Risk,Random Forest
+SIM-01720,SUP-004,PRD-013,Raw Materials,Road,Clear,629.1,0.956,On Time,On Time,23.49,Low Risk,Random Forest
+SIM-02496,SUP-002,PRD-013,Raw Materials,Sea,Clear,2342.4,0.872,On Time,Delayed,54.7,Medium Risk,Random Forest
+SIM-02490,SUP-013,PRD-013,Raw Materials,Road,Clear,1132.6,0.714,On Time,On Time,43.45,Medium Risk,Random Forest
+SIM-02479,SUP-006,PRD-010,Hardware,Air,Clear,543.7,0.839,On Time,On Time,22.84,Low Risk,Random Forest
+SIM-01266,SUP-001,PRD-006,Packaging,Sea,Clear,1727.5,0.928,On Time,On Time,38.27,Medium Risk,Random Forest
+SIM-03297,SUP-004,PRD-007,Packaging,Air,Clear,1854.6,0.906,On Time,On Time,22.12,Low Risk,Random Forest
+SIM-00061,SUP-006,PRD-020,Safety,Road,Rain,1100.0,0.851,On Time,Delayed,57.91,Medium Risk,Random Forest
+SIM-00871,SUP-009,PRD-017,Warehouse Gear,Sea,Storm,1390.3,0.713,Delayed,Delayed,85.14,High Risk,Random Forest
+SIM-00031,SUP-015,PRD-011,Hardware,Rail,Clear,282.2,0.845,Delayed,On Time,47.68,Medium Risk,Random Forest
+SIM-03062,SUP-011,PRD-019,Warehouse Gear,Air,Clear,2082.6,0.822,On Time,On Time,29.57,Low Risk,Random Forest
+SIM-02879,SUP-006,PRD-019,Warehouse Gear,Road,Fog,717.0,0.907,Delayed,Delayed,60.75,Medium Risk,Random Forest
+SIM-03055,SUP-014,PRD-019,Warehouse Gear,Road,Fog,352.2,0.909,Delayed,Delayed,58.35,Medium Risk,Random Forest
+SIM-00729,SUP-012,PRD-014,Raw Materials,Rail,Fog,818.6,0.878,Delayed,Delayed,60.84,Medium Risk,Random Forest
+SIM-02865,SUP-010,PRD-009,Hardware,Rail,Clear,1305.7,0.824,On Time,On Time,35.33,Medium Risk,Random Forest
+SIM-03304,SUP-018,PRD-011,Hardware,Road,Clear,940.3,0.868,On Time,On Time,35.07,Medium Risk,Random Forest
+SIM-02251,SUP-004,PRD-020,Safety,Rail,Clear,742.2,0.913,On Time,On Time,24.29,Low Risk,Random Forest
+SIM-03069,SUP-002,PRD-010,Hardware,Rail,Fog,415.1,0.886,Delayed,Delayed,60.2,Medium Risk,Random Forest
+SIM-00046,SUP-007,PRD-002,Electronics,Rail,Rain,290.8,0.664,Delayed,Delayed,67.96,High Risk,Random Forest
+SIM-00777,SUP-012,PRD-005,Packaging,Road,Clear,1594.6,0.954,On Time,On Time,38.22,Medium Risk,Random Forest
+SIM-01203,SUP-014,PRD-012,Hardware,Road,Rain,1173.5,0.866,Delayed,Delayed,75.58,High Risk,Random Forest
+SIM-02735,SUP-010,PRD-001,Electronics,Sea,Clear,2669.2,0.847,On Time,On Time,38.59,Medium Risk,Random Forest
+SIM-01235,SUP-004,PRD-002,Electronics,Road,Rain,573.6,0.862,Delayed,Delayed,53.3,Medium Risk,Random Forest
+SIM-02794,SUP-006,PRD-006,Packaging,Rail,Clear,1601.1,0.861,On Time,On Time,29.52,Low Risk,Random Forest
+SIM-01805,SUP-009,PRD-007,Packaging,Rail,Rain,726.3,0.763,Delayed,Delayed,74.49,High Risk,Random Forest
+SIM-00890,SUP-005,PRD-011,Hardware,Rail,Clear,1439.4,0.776,On Time,Delayed,50.67,Medium Risk,Random Forest
+SIM-01239,SUP-016,PRD-001,Electronics,Road,Clear,434.9,0.653,On Time,On Time,46.07,Medium Risk,Random Forest
+SIM-00639,SUP-004,PRD-003,Electronics,Rail,Fog,316.1,0.964,Delayed,Delayed,58.59,Medium Risk,Random Forest
+SIM-02442,SUP-005,PRD-011,Hardware,Sea,Clear,1199.1,0.71,Delayed,Delayed,52.4,Medium Risk,Random Forest
+SIM-00775,SUP-006,PRD-007,Packaging,Road,Rain,66.1,0.879,On Time,Delayed,54.62,Medium Risk,Random Forest
+SIM-02506,SUP-017,PRD-006,Packaging,Road,Fog,1468.7,0.844,On Time,Delayed,78.85,High Risk,Random Forest
+SIM-02867,SUP-011,PRD-007,Packaging,Road,Clear,1282.6,0.796,Delayed,Delayed,58.87,Medium Risk,Random Forest
+SIM-00772,SUP-017,PRD-013,Raw Materials,Road,Fog,690.7,0.778,On Time,Delayed,64.2,Medium Risk,Random Forest
+SIM-02673,SUP-012,PRD-014,Raw Materials,Rail,Fog,934.8,0.9,Delayed,Delayed,74.27,High Risk,Random Forest
+SIM-01661,SUP-013,PRD-016,Raw Materials,Road,Clear,1056.4,0.74,Delayed,Delayed,62.31,Medium Risk,Random Forest
+SIM-00526,SUP-018,PRD-014,Raw Materials,Road,Clear,1443.1,0.853,Delayed,On Time,37.25,Medium Risk,Random Forest
+SIM-00073,SUP-014,PRD-003,Electronics,Road,Clear,141.0,0.877,On Time,On Time,47.17,Medium Risk,Random Forest
+SIM-01592,SUP-008,PRD-003,Electronics,Road,Fog,948.7,0.949,Delayed,Delayed,59.47,Medium Risk,Random Forest
+SIM-00279,SUP-014,PRD-014,Raw Materials,Air,Clear,1718.7,0.882,On Time,On Time,30.46,Low Risk,Random Forest
+SIM-02054,SUP-006,PRD-004,Electronics,Road,Clear,1639.6,0.827,On Time,Delayed,54.57,Medium Risk,Random Forest
+SIM-02059,SUP-003,PRD-004,Electronics,Rail,Clear,1311.1,0.813,On Time,On Time,31.04,Low Risk,Random Forest
+SIM-03258,SUP-015,PRD-009,Hardware,Rail,Clear,114.6,0.891,On Time,On Time,44.18,Medium Risk,Random Forest
+SIM-03378,SUP-013,PRD-003,Electronics,Road,Clear,818.2,0.728,Delayed,Delayed,53.08,Medium Risk,Random Forest
+SIM-00234,SUP-002,PRD-014,Raw Materials,Road,Clear,1217.3,0.911,On Time,On Time,35.62,Medium Risk,Random Forest
+SIM-01405,SUP-014,PRD-001,Electronics,Rail,Storm,1102.4,0.941,Delayed,Delayed,69.21,High Risk,Random Forest
+SIM-00523,SUP-018,PRD-017,Warehouse Gear,Rail,Clear,231.2,0.862,On Time,On Time,29.08,Low Risk,Random Forest
+SIM-01537,SUP-003,PRD-008,Packaging,Air,Clear,610.2,0.801,On Time,On Time,26.43,Low Risk,Random Forest
+SIM-02213,SUP-003,PRD-012,Hardware,Sea,Clear,1222.2,0.838,Delayed,On Time,39.92,Medium Risk,Random Forest
+SIM-00691,SUP-015,PRD-018,Warehouse Gear,Air,Fog,1127.2,0.856,Delayed,Delayed,51.24,Medium Risk,Random Forest
+SIM-01708,SUP-010,PRD-006,Packaging,Road,Rain,667.0,0.928,On Time,Delayed,55.22,Medium Risk,Random Forest
+SIM-01412,SUP-011,PRD-015,Raw Materials,Rail,Fog,1175.7,0.84,Delayed,Delayed,73.89,High Risk,Random Forest
+SIM-03175,SUP-006,PRD-002,Electronics,Road,Clear,710.7,0.836,On Time,On Time,29.07,Low Risk,Random Forest
+SIM-02119,SUP-011,PRD-009,Hardware,Road,Clear,1268.1,0.818,Delayed,On Time,43.88,Medium Risk,Random Forest
+SIM-00618,SUP-012,PRD-014,Raw Materials,Rail,Rain,1395.3,0.896,Delayed,Delayed,55.48,Medium Risk,Random Forest
+SIM-03369,SUP-010,PRD-008,Packaging,Rail,Clear,238.2,0.906,On Time,On Time,24.54,Low Risk,Random Forest
+SIM-00624,SUP-004,PRD-016,Raw Materials,Rail,Clear,1384.9,0.924,On Time,On Time,26.08,Low Risk,Random Forest
+SIM-00816,SUP-016,PRD-020,Safety,Sea,Rain,1857.7,0.632,Delayed,Delayed,80.49,High Risk,Random Forest
+SIM-01263,SUP-003,PRD-015,Raw Materials,Rail,Rain,376.8,0.787,Delayed,Delayed,56.37,Medium Risk,Random Forest
+SIM-02731,SUP-009,PRD-018,Warehouse Gear,Rail,Rain,1626.0,0.796,Delayed,Delayed,64.68,Medium Risk,Random Forest
+SIM-00593,SUP-011,PRD-005,Packaging,Rail,Fog,1161.5,0.793,Delayed,Delayed,72.53,High Risk,Random Forest
+SIM-00642,SUP-008,PRD-016,Raw Materials,Road,Clear,713.7,0.931,On Time,On Time,24.71,Low Risk,Random Forest
+SIM-01955,SUP-017,PRD-012,Hardware,Road,Clear,1624.4,0.736,Delayed,Delayed,58.15,Medium Risk,Random Forest
+SIM-00314,SUP-010,PRD-016,Raw Materials,Road,Clear,1643.7,0.954,On Time,On Time,31.23,Low Risk,Random Forest
+SIM-00284,SUP-007,PRD-013,Raw Materials,Air,Clear,1160.7,0.675,On Time,On Time,46.49,Medium Risk,Random Forest
+SIM-01796,SUP-011,PRD-020,Safety,Road,Clear,248.2,0.855,On Time,On Time,26.97,Low Risk,Random Forest
+SIM-00411,SUP-001,PRD-015,Raw Materials,Air,Clear,1770.5,0.945,On Time,On Time,24.17,Low Risk,Random Forest
+SIM-00654,SUP-013,PRD-011,Hardware,Rail,Clear,1433.0,0.708,On Time,Delayed,65.26,High Risk,Random Forest
+SIM-01742,SUP-018,PRD-020,Safety,Road,Clear,398.0,0.842,On Time,On Time,27.33,Low Risk,Random Forest
+SIM-03488,SUP-012,PRD-009,Hardware,Road,Clear,715.6,0.897,On Time,On Time,25.54,Low Risk,Random Forest
+SIM-01467,SUP-008,PRD-011,Hardware,Road,Rain,132.5,0.98,On Time,On Time,43.64,Medium Risk,Random Forest
+SIM-02196,SUP-017,PRD-018,Warehouse Gear,Road,Clear,169.1,0.77,On Time,On Time,25.26,Low Risk,Random Forest
+SIM-03176,SUP-006,PRD-002,Electronics,Sea,Rain,1954.2,0.844,Delayed,Delayed,81.62,High Risk,Random Forest
+SIM-02901,SUP-007,PRD-017,Warehouse Gear,Sea,Clear,2434.9,0.651,Delayed,Delayed,58.62,Medium Risk,Random Forest
+SIM-00190,SUP-003,PRD-004,Electronics,Rail,Clear,1409.6,0.827,Delayed,Delayed,51.63,Medium Risk,Random Forest
+SIM-02689,SUP-014,PRD-017,Warehouse Gear,Sea,Clear,2333.5,0.905,Delayed,On Time,44.23,Medium Risk,Random Forest
+SIM-02527,SUP-013,PRD-014,Raw Materials,Sea,Clear,2694.6,0.698,Delayed,Delayed,74.38,High Risk,Random Forest
+SIM-01460,SUP-003,PRD-007,Packaging,Rail,Clear,1526.9,0.818,On Time,On Time,33.76,Low Risk,Random Forest
+SIM-01867,SUP-003,PRD-001,Electronics,Road,Clear,314.2,0.799,On Time,On Time,25.72,Low Risk,Random Forest
+SIM-01942,SUP-007,PRD-003,Electronics,Road,Clear,1295.5,0.616,Delayed,Delayed,58.91,Medium Risk,Random Forest
+SIM-00020,SUP-001,PRD-003,Electronics,Air,Clear,924.1,0.99,On Time,On Time,22.38,Low Risk,Random Forest
+SIM-02450,SUP-016,PRD-017,Warehouse Gear,Rail,Clear,1015.1,0.667,On Time,Delayed,51.51,Medium Risk,Random Forest
+SIM-01264,SUP-011,PRD-014,Raw Materials,Road,Rain,549.4,0.825,Delayed,Delayed,55.91,Medium Risk,Random Forest
+SIM-01860,SUP-014,PRD-015,Raw Materials,Sea,Clear,1015.8,0.916,On Time,On Time,30.64,Low Risk,Random Forest
+SIM-00738,SUP-008,PRD-011,Hardware,Road,Clear,1233.9,0.951,On Time,On Time,42.96,Medium Risk,Random Forest
+SIM-02515,SUP-013,PRD-003,Electronics,Road,Storm,688.1,0.713,Delayed,Delayed,81.15,High Risk,Random Forest
+SIM-02252,SUP-002,PRD-008,Packaging,Air,Rain,1159.2,0.949,Delayed,Delayed,56.61,Medium Risk,Random Forest
+SIM-03163,SUP-013,PRD-020,Safety,Road,Clear,979.5,0.706,Delayed,On Time,47.77,Medium Risk,Random Forest
+SIM-00615,SUP-017,PRD-006,Packaging,Road,Storm,1156.0,0.802,Delayed,Delayed,79.82,High Risk,Random Forest
+SIM-01431,SUP-012,PRD-001,Electronics,Air,Rain,524.2,0.915,On Time,On Time,31.83,Low Risk,Random Forest
+SIM-02126,SUP-004,PRD-020,Safety,Road,Fog,1206.9,0.885,Delayed,Delayed,66.96,High Risk,Random Forest
+SIM-00434,SUP-018,PRD-001,Electronics,Rail,Clear,1221.0,0.868,On Time,Delayed,51.1,Medium Risk,Random Forest
+SIM-03350,SUP-007,PRD-018,Warehouse Gear,Sea,Clear,1527.0,0.71,Delayed,On Time,48.17,Medium Risk,Random Forest
+SIM-00306,SUP-016,PRD-010,Hardware,Rail,Clear,448.7,0.693,Delayed,Delayed,55.99,Medium Risk,Random Forest
+SIM-03243,SUP-009,PRD-017,Warehouse Gear,Air,Rain,1846.0,0.721,On Time,Delayed,55.14,Medium Risk,Random Forest
+SIM-00778,SUP-013,PRD-011,Hardware,Road,Rain,1229.2,0.666,Delayed,Delayed,79.58,High Risk,Random Forest
+SIM-02429,SUP-012,PRD-009,Hardware,Air,Clear,1469.1,0.99,On Time,On Time,26.48,Low Risk,Random Forest
+SIM-01642,SUP-007,PRD-006,Packaging,Air,Rain,2176.1,0.695,Delayed,Delayed,71.49,High Risk,Random Forest
+SIM-00079,SUP-017,PRD-020,Safety,Rail,Clear,718.3,0.824,Delayed,On Time,28.77,Low Risk,Random Forest
+SIM-00005,SUP-017,PRD-009,Hardware,Road,Rain,282.2,0.806,Delayed,Delayed,66.16,High Risk,Random Forest
+SIM-01268,SUP-008,PRD-004,Electronics,Rail,Clear,302.4,0.99,On Time,On Time,29.41,Low Risk,Random Forest
+SIM-01602,SUP-016,PRD-009,Hardware,Road,Storm,322.0,0.649,Delayed,Delayed,83.12,High Risk,Random Forest
+SIM-01706,SUP-005,PRD-014,Raw Materials,Air,Clear,1158.9,0.702,Delayed,Delayed,52.34,Medium Risk,Random Forest
+SIM-03238,SUP-018,PRD-012,Hardware,Rail,Rain,913.3,0.844,On Time,Delayed,51.09,Medium Risk,Random Forest
+SIM-00453,SUP-018,PRD-014,Raw Materials,Rail,Clear,860.0,0.84,On Time,On Time,27.31,Low Risk,Random Forest
+SIM-01982,SUP-016,PRD-018,Warehouse Gear,Rail,Rain,441.8,0.613,Delayed,Delayed,66.66,High Risk,Random Forest
+SIM-03080,SUP-002,PRD-015,Raw Materials,Road,Rain,587.3,0.888,On Time,On Time,48.32,Medium Risk,Random Forest
+SIM-01543,SUP-003,PRD-003,Electronics,Sea,Clear,1771.5,0.799,On Time,Delayed,51.8,Medium Risk,Random Forest
+SIM-01983,SUP-016,PRD-020,Safety,Road,Clear,835.1,0.655,Delayed,Delayed,50.87,Medium Risk,Random Forest
+SIM-02780,SUP-017,PRD-009,Hardware,Rail,Clear,412.0,0.765,On Time,On Time,30.13,Low Risk,Random Forest
+SIM-01764,SUP-016,PRD-009,Hardware,Road,Fog,504.4,0.642,Delayed,Delayed,66.23,High Risk,Random Forest
+SIM-01075,SUP-016,PRD-012,Hardware,Air,Clear,1210.2,0.634,On Time,On Time,44.01,Medium Risk,Random Forest
+SIM-02732,SUP-004,PRD-012,Hardware,Rail,Fog,1386.7,0.908,On Time,Delayed,79.34,High Risk,Random Forest
+SIM-00050,SUP-005,PRD-016,Raw Materials,Road,Rain,1469.4,0.772,Delayed,Delayed,68.46,High Risk,Random Forest
+SIM-03467,SUP-001,PRD-012,Hardware,Road,Rain,584.7,0.933,On Time,Delayed,59.11,Medium Risk,Random Forest
+SIM-00549,SUP-017,PRD-014,Raw Materials,Sea,Clear,651.8,0.85,On Time,On Time,21.21,Low Risk,Random Forest
+SIM-02707,SUP-003,PRD-009,Hardware,Air,Clear,1718.0,0.891,On Time,On Time,27.03,Low Risk,Random Forest
+SIM-02638,SUP-008,PRD-007,Packaging,Road,Rain,1347.3,0.962,Delayed,Delayed,59.96,Medium Risk,Random Forest
+SIM-00021,SUP-009,PRD-011,Hardware,Rail,Clear,865.1,0.765,On Time,On Time,28.54,Low Risk,Random Forest
+SIM-01600,SUP-001,PRD-002,Electronics,Air,Rain,1209.6,0.914,On Time,On Time,42.94,Medium Risk,Random Forest
+SIM-01466,SUP-017,PRD-010,Hardware,Road,Clear,102.2,0.799,On Time,On Time,26.17,Low Risk,Random Forest
+SIM-00924,SUP-011,PRD-015,Raw Materials,Sea,Clear,1545.7,0.817,Delayed,On Time,36.69,Medium Risk,Random Forest
+SIM-02338,SUP-010,PRD-019,Warehouse Gear,Road,Clear,975.0,0.874,Delayed,Delayed,57.21,Medium Risk,Random Forest
+SIM-00973,SUP-018,PRD-018,Warehouse Gear,Road,Clear,1020.3,0.898,On Time,On Time,23.5,Low Risk,Random Forest
+SIM-03239,SUP-012,PRD-011,Hardware,Road,Fog,926.3,0.923,Delayed,Delayed,59.43,Medium Risk,Random Forest
+SIM-01415,SUP-005,PRD-007,Packaging,Air,Rain,2005.1,0.761,On Time,Delayed,58.18,Medium Risk,Random Forest
+SIM-02946,SUP-017,PRD-019,Warehouse Gear,Rail,Rain,1398.1,0.774,On Time,Delayed,60.39,Medium Risk,Random Forest
+SIM-03356,SUP-016,PRD-017,Warehouse Gear,Road,Clear,510.8,0.633,On Time,On Time,43.79,Medium Risk,Random Forest
+SIM-02991,SUP-013,PRD-011,Hardware,Road,Clear,1100.3,0.736,Delayed,On Time,45.41,Medium Risk,Random Forest
+SIM-01311,SUP-003,PRD-006,Packaging,Air,Clear,398.5,0.841,Delayed,Delayed,50.35,Medium Risk,Random Forest
+SIM-01964,SUP-018,PRD-009,Hardware,Road,Rain,1536.3,0.912,Delayed,Delayed,70.37,High Risk,Random Forest
+SIM-02833,SUP-011,PRD-010,Hardware,Rail,Clear,1224.3,0.768,Delayed,On Time,38.7,Medium Risk,Random Forest
+SIM-00620,SUP-009,PRD-004,Electronics,Road,Fog,111.4,0.754,Delayed,Delayed,65.49,High Risk,Random Forest
+SIM-00915,SUP-016,PRD-018,Warehouse Gear,Rail,Clear,318.4,0.679,On Time,Delayed,53.42,Medium Risk,Random Forest
+SIM-01121,SUP-018,PRD-017,Warehouse Gear,Rail,Clear,1320.3,0.92,On Time,On Time,23.96,Low Risk,Random Forest
+SIM-02032,SUP-006,PRD-003,Electronics,Road,Clear,791.4,0.847,On Time,On Time,23.69,Low Risk,Random Forest
+SIM-02370,SUP-017,PRD-014,Raw Materials,Air,Rain,958.8,0.726,Delayed,Delayed,58.77,Medium Risk,Random Forest
+SIM-00251,SUP-016,PRD-002,Electronics,Road,Clear,249.9,0.666,Delayed,Delayed,51.57,Medium Risk,Random Forest
+SIM-01978,SUP-003,PRD-020,Safety,Sea,Rain,1267.9,0.846,Delayed,Delayed,82.55,High Risk,Random Forest
+DB-PO-2026-0023-30,SUP-006,PRD-004,Packaging,Road,Clear,706.4,0.86,On Time,On Time,23.55,Low Risk,Random Forest
+SIM-01736,SUP-001,PRD-010,Hardware,Road,Storm,1219.6,0.917,On Time,Delayed,80.59,High Risk,Random Forest
+SIM-02881,SUP-009,PRD-008,Packaging,Air,Clear,370.7,0.737,On Time,On Time,30.42,Low Risk,Random Forest
+SIM-02411,SUP-015,PRD-004,Electronics,Road,Clear,950.4,0.852,Delayed,On Time,32.79,Low Risk,Random Forest
+SIM-02902,SUP-016,PRD-016,Raw Materials,Road,Fog,294.6,0.598,On Time,Delayed,65.74,High Risk,Random Forest
+SIM-00937,SUP-018,PRD-010,Hardware,Air,Clear,373.9,0.898,On Time,On Time,30.67,Low Risk,Random Forest
+SIM-00708,SUP-004,PRD-015,Raw Materials,Rail,Fog,1282.8,0.929,Delayed,Delayed,69.95,High Risk,Random Forest
+SIM-02725,SUP-017,PRD-001,Electronics,Air,Storm,2154.8,0.816,Delayed,Delayed,68.61,High Risk,Random Forest
+SIM-02793,SUP-016,PRD-014,Raw Materials,Road,Storm,1368.8,0.633,Delayed,Delayed,84.86,High Risk,Random Forest
+SIM-02546,SUP-010,PRD-007,Packaging,Road,Rain,899.5,0.88,Delayed,Delayed,71.51,High Risk,Random Forest
+SIM-00908,SUP-001,PRD-011,Hardware,Road,Clear,945.1,0.945,Delayed,On Time,29.56,Low Risk,Random Forest
+SIM-00485,SUP-014,PRD-016,Raw Materials,Road,Storm,796.2,0.967,Delayed,Delayed,69.88,High Risk,Random Forest
+SIM-02477,SUP-008,PRD-009,Hardware,Road,Clear,1352.5,0.99,Delayed,On Time,49.43,Medium Risk,Random Forest
+SIM-01517,SUP-010,PRD-007,Packaging,Rail,Clear,778.4,0.88,On Time,On Time,27.63,Low Risk,Random Forest
+SIM-01116,SUP-005,PRD-018,Warehouse Gear,Road,Clear,708.9,0.759,On Time,On Time,26.56,Low Risk,Random Forest
+SIM-01224,SUP-016,PRD-003,Electronics,Air,Clear,865.0,0.653,On Time,Delayed,50.19,Medium Risk,Random Forest
+SIM-01019,SUP-002,PRD-008,Packaging,Rail,Rain,1162.7,0.886,Delayed,Delayed,71.79,High Risk,Random Forest
+SIM-02181,SUP-002,PRD-020,Safety,Rail,Clear,1395.4,0.906,On Time,On Time,27.94,Low Risk,Random Forest
+SIM-01698,SUP-014,PRD-001,Electronics,Sea,Clear,1881.2,0.908,On Time,Delayed,53.53,Medium Risk,Random Forest
+SIM-01685,SUP-017,PRD-007,Packaging,Air,Storm,2079.0,0.823,Delayed,Delayed,63.94,Medium Risk,Random Forest
+SIM-02900,SUP-014,PRD-004,Electronics,Road,Clear,719.9,0.922,Delayed,On Time,24.07,Low Risk,Random Forest
+SIM-01916,SUP-014,PRD-008,Packaging,Sea,Rain,1130.3,0.882,Delayed,Delayed,70.25,High Risk,Random Forest
+SIM-00051,SUP-014,PRD-011,Hardware,Road,Clear,1398.8,0.877,On Time,On Time,37.6,Medium Risk,Random Forest
+SIM-03010,SUP-013,PRD-008,Packaging,Road,Clear,116.2,0.681,On Time,On Time,48.49,Medium Risk,Random Forest
+SIM-01675,SUP-011,PRD-012,Hardware,Rail,Clear,743.8,0.817,On Time,On Time,27.89,Low Risk,Random Forest
+SIM-00740,SUP-001,PRD-020,Safety,Rail,Clear,1006.0,0.956,On Time,On Time,24.53,Low Risk,Random Forest
+SIM-02407,SUP-001,PRD-006,Packaging,Sea,Clear,2536.3,0.97,On Time,Delayed,58.89,Medium Risk,Random Forest
+SIM-00933,SUP-011,PRD-017,Warehouse Gear,Air,Rain,392.1,0.829,Delayed,On Time,34.09,Low Risk,Random Forest
+SIM-01269,SUP-016,PRD-015,Raw Materials,Road,Storm,213.3,0.66,On Time,Delayed,77.08,High Risk,Random Forest
+SIM-01995,SUP-003,PRD-011,Hardware,Sea,Clear,1138.8,0.782,On Time,On Time,41.36,Medium Risk,Random Forest
+SIM-02441,SUP-004,PRD-011,Hardware,Road,Fog,820.1,0.886,On Time,Delayed,62.35,Medium Risk,Random Forest
+SIM-00858,SUP-001,PRD-011,Hardware,Air,Rain,1551.5,0.946,On Time,On Time,48.64,Medium Risk,Random Forest
+SIM-00656,SUP-010,PRD-019,Warehouse Gear,Rail,Fog,1171.9,0.902,Delayed,Delayed,62.75,Medium Risk,Random Forest
+SIM-02385,SUP-013,PRD-005,Packaging,Sea,Storm,2232.2,0.712,Delayed,Delayed,75.4,High Risk,Random Forest
+SIM-02733,SUP-001,PRD-010,Hardware,Road,Storm,542.6,0.897,On Time,Delayed,69.07,High Risk,Random Forest
+SIM-03096,SUP-008,PRD-014,Raw Materials,Road,Clear,1435.7,0.95,On Time,On Time,28.37,Low Risk,Random Forest
+SIM-02870,SUP-001,PRD-002,Electronics,Rail,Fog,425.1,0.904,Delayed,Delayed,55.34,Medium Risk,Random Forest
+SIM-03278,SUP-015,PRD-003,Electronics,Road,Clear,1485.0,0.806,On Time,On Time,35.03,Medium Risk,Random Forest
+SIM-00097,SUP-004,PRD-020,Safety,Road,Clear,107.8,0.945,On Time,On Time,27.08,Low Risk,Random Forest
+SIM-03466,SUP-015,PRD-009,Hardware,Rail,Clear,544.6,0.807,On Time,On Time,24.97,Low Risk,Random Forest
+SIM-00122,SUP-014,PRD-006,Packaging,Road,Clear,397.5,0.913,On Time,On Time,23.63,Low Risk,Random Forest
+SIM-02428,SUP-007,PRD-016,Raw Materials,Sea,Clear,2622.3,0.702,Delayed,Delayed,61.27,Medium Risk,Random Forest
+SIM-02455,SUP-011,PRD-006,Packaging,Road,Rain,166.0,0.817,On Time,Delayed,67.95,High Risk,Random Forest
+SIM-02067,SUP-018,PRD-016,Raw Materials,Road,Clear,917.9,0.944,On Time,On Time,28.17,Low Risk,Random Forest
+SIM-00183,SUP-003,PRD-002,Electronics,Road,Storm,776.4,0.823,Delayed,Delayed,78.06,High Risk,Random Forest
+SIM-03156,SUP-011,PRD-014,Raw Materials,Air,Rain,476.0,0.833,On Time,On Time,41.1,Medium Risk,Random Forest
+SIM-03353,SUP-017,PRD-016,Raw Materials,Rail,Fog,960.1,0.818,Delayed,Delayed,70.35,High Risk,Random Forest
+SIM-00370,SUP-011,PRD-001,Electronics,Rail,Rain,156.7,0.786,Delayed,Delayed,54.77,Medium Risk,Random Forest
+SIM-01353,SUP-005,PRD-016,Raw Materials,Road,Clear,1445.0,0.74,Delayed,On Time,43.56,Medium Risk,Random Forest
+SIM-03302,SUP-015,PRD-020,Safety,Sea,Clear,1239.4,0.789,Delayed,Delayed,55.32,Medium Risk,Random Forest
+SIM-02110,SUP-013,PRD-013,Raw Materials,Road,Clear,332.5,0.715,On Time,On Time,33.26,Low Risk,Random Forest
+SIM-01017,SUP-010,PRD-005,Packaging,Road,Storm,217.6,0.899,Delayed,Delayed,74.4,High Risk,Random Forest
+SIM-03154,SUP-005,PRD-008,Packaging,Road,Rain,1218.5,0.687,Delayed,Delayed,81.8,High Risk,Random Forest
+SIM-01169,SUP-014,PRD-017,Warehouse Gear,Sea,Clear,1805.3,0.921,On Time,On Time,33.02,Low Risk,Random Forest
+SIM-02984,SUP-013,PRD-013,Raw Materials,Road,Fog,440.8,0.678,Delayed,Delayed,68.4,High Risk,Random Forest
+SIM-00378,SUP-012,PRD-002,Electronics,Sea,Clear,1754.6,0.917,On Time,Delayed,51.95,Medium Risk,Random Forest
+SIM-03449,SUP-007,PRD-015,Raw Materials,Road,Clear,435.1,0.687,Delayed,On Time,41.23,Medium Risk,Random Forest
+SIM-00380,SUP-009,PRD-016,Raw Materials,Road,Clear,92.0,0.79,On Time,On Time,49.02,Medium Risk,Random Forest
+SIM-00978,SUP-003,PRD-006,Packaging,Rail,Rain,416.7,0.849,Delayed,Delayed,71.18,High Risk,Random Forest
+SIM-00305,SUP-004,PRD-020,Safety,Sea,Clear,2026.6,0.886,Delayed,On Time,33.11,Low Risk,Random Forest
+SIM-00037,SUP-013,PRD-002,Electronics,Road,Fog,1272.4,0.721,Delayed,Delayed,77.44,High Risk,Random Forest
+SIM-03339,SUP-010,PRD-001,Electronics,Road,Clear,1228.3,0.863,On Time,On Time,32.71,Low Risk,Random Forest
+SIM-02740,SUP-005,PRD-017,Warehouse Gear,Road,Rain,1602.2,0.748,Delayed,Delayed,72.57,High Risk,Random Forest
+SIM-02093,SUP-003,PRD-013,Raw Materials,Air,Clear,1041.2,0.853,On Time,On Time,24.59,Low Risk,Random Forest
+SIM-00299,SUP-014,PRD-005,Packaging,Air,Fog,922.7,0.927,On Time,Delayed,52.65,Medium Risk,Random Forest
+SIM-03462,SUP-016,PRD-006,Packaging,Air,Fog,407.7,0.635,On Time,Delayed,61.62,Medium Risk,Random Forest
+SIM-02493,SUP-001,PRD-011,Hardware,Sea,Rain,1465.2,0.937,Delayed,Delayed,73.88,High Risk,Random Forest
+SIM-01538,SUP-004,PRD-007,Packaging,Road,Clear,685.8,0.911,On Time,On Time,39.53,Medium Risk,Random Forest
+SIM-01927,SUP-001,PRD-009,Hardware,Road,Clear,761.3,0.965,Delayed,On Time,40.79,Medium Risk,Random Forest
+SIM-02928,SUP-003,PRD-003,Electronics,Rail,Rain,825.3,0.811,Delayed,Delayed,51.61,Medium Risk,Random Forest
+SIM-03031,SUP-015,PRD-014,Raw Materials,Road,Rain,1494.3,0.785,On Time,Delayed,74.2,High Risk,Random Forest
+SIM-01826,SUP-005,PRD-005,Packaging,Road,Clear,451.5,0.74,On Time,On Time,26.82,Low Risk,Random Forest
+SIM-00161,SUP-008,PRD-005,Packaging,Road,Clear,1293.5,0.931,On Time,On Time,47.91,Medium Risk,Random Forest
+SIM-03145,SUP-009,PRD-007,Packaging,Rail,Rain,643.9,0.811,On Time,Delayed,55.4,Medium Risk,Random Forest
+SIM-02808,SUP-012,PRD-006,Packaging,Rail,Clear,148.9,0.916,On Time,On Time,47.36,Medium Risk,Random Forest
+SIM-00241,SUP-004,PRD-005,Packaging,Rail,Storm,722.9,0.915,Delayed,Delayed,65.81,High Risk,Random Forest
+SIM-02802,SUP-006,PRD-002,Electronics,Air,Rain,2080.6,0.826,Delayed,Delayed,50.87,Medium Risk,Random Forest
+SIM-03323,SUP-015,PRD-013,Raw Materials,Sea,Clear,1926.9,0.747,Delayed,Delayed,54.06,Medium Risk,Random Forest
+SIM-01131,SUP-018,PRD-009,Hardware,Road,Clear,1034.4,0.916,Delayed,On Time,33.41,Low Risk,Random Forest
+SIM-01875,SUP-013,PRD-013,Raw Materials,Road,Storm,649.2,0.743,Delayed,Delayed,76.76,High Risk,Random Forest
+SIM-02936,SUP-017,PRD-017,Warehouse Gear,Sea,Clear,2221.9,0.757,On Time,On Time,49.07,Medium Risk,Random Forest
+SIM-00504,SUP-003,PRD-005,Packaging,Sea,Clear,2427.4,0.81,On Time,Delayed,56.12,Medium Risk,Random Forest
+SIM-02927,SUP-004,PRD-004,Electronics,Rail,Clear,225.3,0.944,Delayed,On Time,28.07,Low Risk,Random Forest
+SIM-01068,SUP-007,PRD-014,Raw Materials,Rail,Rain,1380.3,0.708,Delayed,Delayed,69.62,High Risk,Random Forest
+SIM-01866,SUP-017,PRD-019,Warehouse Gear,Road,Fog,1330.2,0.8,Delayed,Delayed,78.54,High Risk,Random Forest
+SIM-00686,SUP-006,PRD-008,Packaging,Rail,Rain,756.3,0.851,Delayed,Delayed,50.93,Medium Risk,Random Forest
+SIM-02329,SUP-004,PRD-015,Raw Materials,Sea,Clear,1123.7,0.872,Delayed,On Time,30.89,Low Risk,Random Forest
+SIM-01922,SUP-005,PRD-002,Electronics,Road,Clear,181.9,0.72,Delayed,On Time,32.22,Low Risk,Random Forest
+SIM-01342,SUP-003,PRD-009,Hardware,Rail,Clear,1325.8,0.823,On Time,On Time,31.12,Low Risk,Random Forest
+SIM-02548,SUP-003,PRD-008,Packaging,Road,Fog,479.7,0.831,Delayed,Delayed,56.01,Medium Risk,Random Forest
+SIM-01071,SUP-018,PRD-020,Safety,Rail,Clear,1556.3,0.873,Delayed,On Time,26.5,Low Risk,Random Forest
+SIM-01915,SUP-010,PRD-019,Warehouse Gear,Road,Rain,904.4,0.912,On Time,On Time,41.84,Medium Risk,Random Forest
+SIM-02693,SUP-004,PRD-004,Electronics,Road,Clear,1107.8,0.929,Delayed,On Time,30.26,Low Risk,Random Forest
+SIM-01619,SUP-007,PRD-019,Warehouse Gear,Sea,Clear,2447.5,0.673,Delayed,Delayed,63.57,Medium Risk,Random Forest
+SIM-02973,SUP-016,PRD-009,Hardware,Road,Storm,1186.9,0.653,Delayed,Delayed,86.58,High Risk,Random Forest
+SIM-03209,SUP-004,PRD-002,Electronics,Rail,Rain,851.5,0.878,On Time,On Time,44.24,Medium Risk,Random Forest
+SIM-01962,SUP-009,PRD-005,Packaging,Road,Clear,555.2,0.792,Delayed,On Time,49.85,Medium Risk,Random Forest
+SIM-02230,SUP-007,PRD-015,Raw Materials,Air,Clear,1592.6,0.688,On Time,On Time,48.55,Medium Risk,Random Forest
+SIM-01656,SUP-014,PRD-005,Packaging,Sea,Clear,656.8,0.899,On Time,On Time,32.11,Low Risk,Random Forest
+SIM-02337,SUP-017,PRD-014,Raw Materials,Road,Clear,220.3,0.79,Delayed,On Time,33.03,Low Risk,Random Forest
+SIM-01481,SUP-017,PRD-005,Packaging,Road,Fog,1032.8,0.8,Delayed,Delayed,71.79,High Risk,Random Forest
+SIM-01365,SUP-003,PRD-007,Packaging,Road,Clear,1154.4,0.825,Delayed,Delayed,61.88,Medium Risk,Random Forest
+SIM-00959,SUP-011,PRD-019,Warehouse Gear,Sea,Rain,1992.8,0.798,Delayed,Delayed,80.22,High Risk,Random Forest
+SIM-00460,SUP-004,PRD-004,Electronics,Sea,Rain,2139.8,0.881,On Time,Delayed,79.86,High Risk,Random Forest
+SIM-00218,SUP-011,PRD-012,Hardware,Air,Storm,1900.6,0.813,Delayed,Delayed,74.28,High Risk,Random Forest
+SIM-02443,SUP-001,PRD-007,Packaging,Rail,Clear,789.6,0.907,On Time,On Time,26.13,Low Risk,Random Forest
+SIM-03132,SUP-017,PRD-005,Packaging,Rail,Rain,1205.3,0.83,On Time,Delayed,66.59,High Risk,Random Forest
+SIM-02105,SUP-005,PRD-010,Hardware,Road,Clear,1197.0,0.747,On Time,Delayed,58.29,Medium Risk,Random Forest
+SIM-02640,SUP-001,PRD-005,Packaging,Rail,Clear,347.5,0.966,On Time,On Time,24.53,Low Risk,Random Forest
+SIM-03325,SUP-007,PRD-011,Hardware,Road,Clear,239.1,0.675,On Time,Delayed,55.68,Medium Risk,Random Forest
+SIM-02080,SUP-015,PRD-013,Raw Materials,Rail,Rain,1128.7,0.856,Delayed,Delayed,52.43,Medium Risk,Random Forest
+SIM-02467,SUP-017,PRD-005,Packaging,Air,Fog,555.1,0.769,On Time,Delayed,53.71,Medium Risk,Random Forest
+SIM-02836,SUP-011,PRD-003,Electronics,Road,Rain,791.8,0.834,On Time,Delayed,59.84,Medium Risk,Random Forest
+SIM-02650,SUP-006,PRD-011,Hardware,Sea,Clear,1126.2,0.824,On Time,On Time,37.25,Medium Risk,Random Forest
+SIM-01754,SUP-016,PRD-009,Hardware,Road,Rain,294.4,0.657,Delayed,Delayed,66.29,High Risk,Random Forest
+SIM-02116,SUP-009,PRD-015,Raw Materials,Road,Rain,1223.4,0.758,Delayed,Delayed,67.09,High Risk,Random Forest
+SIM-02988,SUP-004,PRD-001,Electronics,Air,Fog,369.3,0.936,On Time,On Time,47.67,Medium Risk,Random Forest
+SIM-00585,SUP-018,PRD-006,Packaging,Rail,Clear,1016.6,0.856,On Time,On Time,44.34,Medium Risk,Random Forest
+SIM-02796,SUP-002,PRD-002,Electronics,Road,Clear,395.9,0.885,On Time,On Time,26.33,Low Risk,Random Forest
+SIM-01765,SUP-003,PRD-020,Safety,Air,Rain,1232.6,0.851,On Time,On Time,44.63,Medium Risk,Random Forest
+SIM-02929,SUP-014,PRD-004,Electronics,Road,Clear,1488.1,0.954,On Time,On Time,30.98,Low Risk,Random Forest
+SIM-00273,SUP-005,PRD-015,Raw Materials,Road,Clear,942.5,0.727,Delayed,On Time,34.7,Low Risk,Random Forest
+SIM-02804,SUP-015,PRD-007,Packaging,Sea,Clear,1017.4,0.876,On Time,On Time,27.25,Low Risk,Random Forest
+SIM-00335,SUP-009,PRD-014,Raw Materials,Road,Clear,121.6,0.745,On Time,On Time,30.14,Low Risk,Random Forest
+SIM-01049,SUP-001,PRD-011,Hardware,Road,Clear,1099.0,0.922,On Time,On Time,37.8,Medium Risk,Random Forest
+SIM-03287,SUP-004,PRD-013,Raw Materials,Road,Rain,270.4,0.914,On Time,Delayed,54.7,Medium Risk,Random Forest
+SIM-02554,SUP-016,PRD-003,Electronics,Air,Clear,1776.3,0.668,On Time,On Time,43.71,Medium Risk,Random Forest
+SIM-03275,SUP-006,PRD-005,Packaging,Road,Clear,1238.5,0.893,On Time,On Time,42.0,Medium Risk,Random Forest
+SIM-03067,SUP-001,PRD-006,Packaging,Road,Clear,346.8,0.941,On Time,On Time,31.04,Low Risk,Random Forest
+SIM-00433,SUP-001,PRD-015,Raw Materials,Road,Clear,1396.0,0.92,Delayed,Delayed,50.07,Medium Risk,Random Forest
+SIM-01372,SUP-010,PRD-006,Packaging,Road,Clear,886.1,0.813,On Time,On Time,39.99,Medium Risk,Random Forest
+SIM-00561,SUP-009,PRD-015,Raw Materials,Road,Fog,1022.9,0.79,Delayed,Delayed,80.45,High Risk,Random Forest
+SIM-01865,SUP-004,PRD-014,Raw Materials,Rail,Clear,725.2,0.876,On Time,On Time,26.67,Low Risk,Random Forest
+SIM-01578,SUP-015,PRD-015,Raw Materials,Road,Rain,750.3,0.835,On Time,Delayed,50.32,Medium Risk,Random Forest
+SIM-02877,SUP-017,PRD-019,Warehouse Gear,Road,Clear,1462.6,0.764,On Time,On Time,46.76,Medium Risk,Random Forest
+SIM-01529,SUP-006,PRD-012,Hardware,Rail,Clear,84.4,0.855,Delayed,On Time,25.49,Low Risk,Random Forest
+SIM-01423,SUP-018,PRD-017,Warehouse Gear,Air,Fog,2192.3,0.912,On Time,Delayed,52.43,Medium Risk,Random Forest
+SIM-03218,SUP-007,PRD-016,Raw Materials,Rail,Rain,414.2,0.685,Delayed,Delayed,62.14,Medium Risk,Random Forest
+SIM-00925,SUP-014,PRD-015,Raw Materials,Air,Fog,1964.1,0.861,On Time,Delayed,55.66,Medium Risk,Random Forest
+SIM-03174,SUP-006,PRD-019,Warehouse Gear,Air,Rain,1887.1,0.836,Delayed,Delayed,50.7,Medium Risk,Random Forest
+SIM-02179,SUP-016,PRD-020,Safety,Rail,Rain,98.8,0.702,Delayed,Delayed,59.77,Medium Risk,Random Forest
+SIM-02993,SUP-017,PRD-007,Packaging,Rail,Clear,1015.1,0.813,Delayed,Delayed,58.7,Medium Risk,Random Forest
+SIM-03348,SUP-005,PRD-014,Raw Materials,Road,Fog,1193.1,0.712,Delayed,Delayed,88.54,High Risk,Random Forest
+SIM-01574,SUP-004,PRD-008,Packaging,Road,Clear,1649.2,0.904,On Time,On Time,37.6,Medium Risk,Random Forest
+SIM-00578,SUP-003,PRD-018,Warehouse Gear,Air,Clear,1867.0,0.795,Delayed,On Time,35.14,Medium Risk,Random Forest
+SIM-00276,SUP-008,PRD-016,Raw Materials,Rail,Fog,219.8,0.99,Delayed,Delayed,55.7,Medium Risk,Random Forest
+SIM-01747,SUP-008,PRD-012,Hardware,Road,Clear,1374.0,0.931,On Time,On Time,47.43,Medium Risk,Random Forest
+SIM-00195,SUP-011,PRD-019,Warehouse Gear,Sea,Clear,2278.6,0.832,On Time,Delayed,55.21,Medium Risk,Random Forest
+SIM-01979,SUP-016,PRD-019,Warehouse Gear,Sea,Storm,1765.2,0.692,Delayed,Delayed,88.39,High Risk,Random Forest
+SIM-01005,SUP-006,PRD-003,Electronics,Road,Rain,945.7,0.849,On Time,On Time,48.21,Medium Risk,Random Forest
+SIM-00542,SUP-018,PRD-010,Hardware,Sea,Fog,2641.2,0.848,Delayed,Delayed,82.2,High Risk,Random Forest
+SIM-01525,SUP-017,PRD-016,Raw Materials,Road,Fog,359.6,0.799,Delayed,Delayed,77.05,High Risk,Random Forest
+SIM-00673,SUP-012,PRD-020,Safety,Rail,Clear,156.4,0.909,On Time,On Time,25.4,Low Risk,Random Forest
+SIM-02039,SUP-017,PRD-018,Warehouse Gear,Air,Clear,1360.5,0.798,On Time,On Time,40.54,Medium Risk,Random Forest
+SIM-00291,SUP-013,PRD-013,Raw Materials,Rail,Clear,908.1,0.743,Delayed,On Time,38.84,Medium Risk,Random Forest
+SIM-00212,SUP-002,PRD-019,Warehouse Gear,Road,Clear,504.2,0.884,Delayed,Delayed,50.01,Medium Risk,Random Forest
+SIM-01702,SUP-015,PRD-003,Electronics,Road,Clear,86.4,0.872,On Time,On Time,29.14,Low Risk,Random Forest
+SIM-03295,SUP-004,PRD-009,Hardware,Rail,Fog,630.8,0.846,Delayed,Delayed,65.52,High Risk,Random Forest
+SIM-03172,SUP-004,PRD-014,Raw Materials,Road,Clear,633.6,0.888,On Time,On Time,44.11,Medium Risk,Random Forest
+SIM-00319,SUP-018,PRD-002,Electronics,Road,Clear,940.0,0.918,On Time,On Time,29.32,Low Risk,Random Forest
+SIM-00826,SUP-016,PRD-010,Hardware,Road,Clear,1248.6,0.656,Delayed,Delayed,58.14,Medium Risk,Random Forest
+SIM-02785,SUP-014,PRD-008,Packaging,Air,Rain,1299.6,0.895,On Time,Delayed,50.83,Medium Risk,Random Forest
+SIM-02301,SUP-008,PRD-018,Warehouse Gear,Road,Clear,1061.4,0.943,On Time,On Time,32.32,Low Risk,Random Forest
+SIM-03169,SUP-006,PRD-007,Packaging,Road,Clear,1252.6,0.835,On Time,On Time,38.62,Medium Risk,Random Forest
+SIM-00751,SUP-017,PRD-008,Packaging,Road,Clear,426.0,0.785,On Time,On Time,39.94,Medium Risk,Random Forest
+SIM-02367,SUP-013,PRD-020,Safety,Road,Clear,388.2,0.724,Delayed,Delayed,51.43,Medium Risk,Random Forest
+SIM-01613,SUP-017,PRD-019,Warehouse Gear,Sea,Rain,2110.4,0.802,Delayed,Delayed,86.59,High Risk,Random Forest
+SIM-00596,SUP-003,PRD-007,Packaging,Rail,Fog,673.0,0.849,Delayed,Delayed,53.52,Medium Risk,Random Forest
+SIM-01009,SUP-006,PRD-008,Packaging,Road,Clear,1559.1,0.798,Delayed,Delayed,56.05,Medium Risk,Random Forest
+SIM-02183,SUP-010,PRD-015,Raw Materials,Road,Clear,1471.7,0.831,On Time,On Time,34.33,Low Risk,Random Forest
+SIM-02081,SUP-007,PRD-005,Packaging,Road,Clear,257.6,0.69,Delayed,Delayed,52.5,Medium Risk,Random Forest
+SIM-02302,SUP-008,PRD-008,Packaging,Sea,Clear,1061.5,0.942,On Time,On Time,36.26,Medium Risk,Random Forest
+SIM-01375,SUP-005,PRD-017,Warehouse Gear,Rail,Clear,1430.0,0.784,On Time,On Time,34.85,Low Risk,Random Forest
+SIM-02980,SUP-013,PRD-001,Electronics,Rail,Clear,144.9,0.67,On Time,On Time,46.61,Medium Risk,Random Forest
+SIM-00317,SUP-002,PRD-014,Raw Materials,Sea,Rain,2163.7,0.918,Delayed,Delayed,85.63,High Risk,Random Forest
+SIM-03493,SUP-008,PRD-007,Packaging,Road,Rain,195.6,0.956,Delayed,On Time,49.44,Medium Risk,Random Forest
+SIM-02014,SUP-017,PRD-003,Electronics,Rail,Rain,986.8,0.832,Delayed,On Time,49.12,Medium Risk,Random Forest
+SIM-02231,SUP-012,PRD-013,Raw Materials,Rail,Clear,730.5,0.922,On Time,On Time,24.55,Low Risk,Random Forest
+SIM-02164,SUP-009,PRD-010,Hardware,Road,Rain,452.7,0.777,Delayed,Delayed,53.8,Medium Risk,Random Forest
+SIM-00063,SUP-006,PRD-020,Safety,Air,Storm,1871.8,0.875,Delayed,Delayed,66.51,High Risk,Random Forest
+SIM-02708,SUP-010,PRD-020,Safety,Air,Clear,1791.9,0.866,On Time,On Time,37.79,Medium Risk,Random Forest
+SIM-00721,SUP-017,PRD-014,Raw Materials,Road,Clear,275.6,0.751,Delayed,On Time,33.21,Low Risk,Random Forest
+SIM-03354,SUP-015,PRD-015,Raw Materials,Air,Clear,665.5,0.869,On Time,On Time,23.26,Low Risk,Random Forest
+SIM-02938,SUP-008,PRD-008,Packaging,Road,Clear,920.1,0.941,On Time,On Time,29.23,Low Risk,Random Forest
+SIM-02617,SUP-013,PRD-004,Electronics,Road,Clear,931.4,0.747,Delayed,On Time,48.98,Medium Risk,Random Forest
+SIM-02905,SUP-012,PRD-009,Hardware,Air,Clear,1978.1,0.92,On Time,On Time,18.81,Low Risk,Random Forest
+SIM-00493,SUP-010,PRD-016,Raw Materials,Road,Clear,1211.7,0.882,On Time,On Time,34.94,Low Risk,Random Forest
+SIM-01988,SUP-008,PRD-013,Raw Materials,Rail,Clear,273.0,0.978,On Time,On Time,28.96,Low Risk,Random Forest
+SIM-01198,SUP-008,PRD-006,Packaging,Sea,Clear,2566.1,0.873,On Time,Delayed,51.1,Medium Risk,Random Forest
+SIM-03076,SUP-002,PRD-015,Raw Materials,Road,Storm,829.4,0.925,On Time,Delayed,71.51,High Risk,Random Forest
+SIM-02665,SUP-012,PRD-020,Safety,Road,Fog,880.2,0.93,Delayed,Delayed,59.94,Medium Risk,Random Forest
+SIM-00410,SUP-003,PRD-013,Raw Materials,Rail,Clear,1502.8,0.863,On Time,On Time,27.83,Low Risk,Random Forest
+SIM-02571,SUP-015,PRD-005,Packaging,Rail,Fog,404.2,0.812,Delayed,Delayed,64.93,Medium Risk,Random Forest
+SIM-01888,SUP-008,PRD-019,Warehouse Gear,Rail,Rain,642.6,0.977,On Time,On Time,36.45,Medium Risk,Random Forest
+SIM-03056,SUP-013,PRD-010,Hardware,Rail,Clear,1139.5,0.658,On Time,Delayed,58.34,Medium Risk,Random Forest
+SIM-02356,SUP-004,PRD-018,Warehouse Gear,Air,Rain,1720.1,0.889,Delayed,Delayed,50.42,Medium Risk,Random Forest
+SIM-03358,SUP-004,PRD-001,Electronics,Road,Rain,729.8,0.932,Delayed,On Time,48.11,Medium Risk,Random Forest
+SIM-02880,SUP-017,PRD-008,Packaging,Road,Storm,1478.9,0.824,On Time,Delayed,77.63,High Risk,Random Forest
+SIM-02967,SUP-014,PRD-007,Packaging,Road,Clear,1547.8,0.912,Delayed,On Time,47.13,Medium Risk,Random Forest
+SIM-02818,SUP-014,PRD-020,Safety,Road,Rain,674.1,0.957,On Time,On Time,47.44,Medium Risk,Random Forest
+SIM-00438,SUP-014,PRD-004,Electronics,Road,Clear,1398.8,0.888,On Time,On Time,34.19,Low Risk,Random Forest
+SIM-00616,SUP-004,PRD-012,Hardware,Road,Rain,1619.8,0.905,Delayed,Delayed,69.17,High Risk,Random Forest
+SIM-01935,SUP-013,PRD-009,Hardware,Road,Rain,1538.5,0.68,Delayed,Delayed,75.87,High Risk,Random Forest
+SIM-01346,SUP-010,PRD-017,Warehouse Gear,Road,Clear,1184.1,0.855,On Time,On Time,34.87,Low Risk,Random Forest
+SIM-00184,SUP-003,PRD-002,Electronics,Road,Rain,305.3,0.82,Delayed,Delayed,50.69,Medium Risk,Random Forest
+SIM-01401,SUP-001,PRD-020,Safety,Air,Storm,1888.6,0.917,Delayed,Delayed,62.42,Medium Risk,Random Forest
+SIM-02675,SUP-001,PRD-001,Electronics,Rail,Rain,82.2,0.959,On Time,On Time,44.31,Medium Risk,Random Forest
+SIM-01990,SUP-011,PRD-014,Raw Materials,Rail,Clear,1638.6,0.773,On Time,On Time,35.73,Medium Risk,Random Forest
+SIM-00069,SUP-018,PRD-013,Raw Materials,Rail,Clear,1486.2,0.906,On Time,On Time,30.25,Low Risk,Random Forest
+SIM-00669,SUP-001,PRD-006,Packaging,Road,Rain,1617.0,0.978,Delayed,Delayed,64.61,Medium Risk,Random Forest
+SIM-03282,SUP-008,PRD-002,Electronics,Air,Clear,713.2,0.885,On Time,On Time,29.06,Low Risk,Random Forest
+SIM-02743,SUP-001,PRD-013,Raw Materials,Road,Clear,994.1,0.935,Delayed,On Time,31.37,Low Risk,Random Forest
+SIM-03459,SUP-011,PRD-010,Hardware,Road,Clear,987.2,0.8,Delayed,Delayed,50.36,Medium Risk,Random Forest
+SIM-00762,SUP-018,PRD-001,Electronics,Rail,Clear,64.1,0.837,On Time,On Time,20.06,Low Risk,Random Forest
+SIM-02503,SUP-012,PRD-016,Raw Materials,Road,Clear,763.5,0.93,On Time,On Time,25.37,Low Risk,Random Forest
+SIM-03419,SUP-005,PRD-012,Hardware,Rail,Clear,1547.9,0.724,On Time,On Time,41.28,Medium Risk,Random Forest
+SIM-00966,SUP-005,PRD-015,Raw Materials,Sea,Clear,910.0,0.76,On Time,On Time,35.04,Medium Risk,Random Forest
+SIM-02840,SUP-010,PRD-006,Packaging,Road,Rain,597.0,0.896,On Time,On Time,48.53,Medium Risk,Random Forest
+SIM-01687,SUP-010,PRD-008,Packaging,Road,Clear,62.2,0.897,Delayed,On Time,27.85,Low Risk,Random Forest
+SIM-02580,SUP-002,PRD-001,Electronics,Road,Rain,1048.0,0.891,Delayed,On Time,42.04,Medium Risk,Random Forest
+SIM-01054,SUP-018,PRD-011,Hardware,Road,Fog,576.2,0.89,Delayed,Delayed,58.85,Medium Risk,Random Forest
+SIM-01814,SUP-017,PRD-011,Hardware,Rail,Clear,1380.7,0.805,Delayed,On Time,49.58,Medium Risk,Random Forest
+SIM-03136,SUP-003,PRD-016,Raw Materials,Rail,Clear,965.2,0.796,Delayed,On Time,29.88,Low Risk,Random Forest
+SIM-00272,SUP-018,PRD-005,Packaging,Road,Fog,624.9,0.869,Delayed,Delayed,63.44,Medium Risk,Random Forest
+SIM-01827,SUP-004,PRD-012,Hardware,Sea,Clear,614.5,0.87,On Time,On Time,30.55,Low Risk,Random Forest
+SIM-03425,SUP-008,PRD-007,Packaging,Road,Rain,1320.2,0.95,On Time,Delayed,61.91,Medium Risk,Random Forest
+SIM-01596,SUP-010,PRD-009,Hardware,Road,Storm,1313.6,0.867,Delayed,Delayed,80.68,High Risk,Random Forest
+SIM-01725,SUP-013,PRD-004,Electronics,Road,Clear,101.1,0.722,Delayed,On Time,38.45,Medium Risk,Random Forest
+SIM-01474,SUP-006,PRD-019,Warehouse Gear,Air,Clear,1118.8,0.859,On Time,On Time,25.35,Low Risk,Random Forest
+SIM-01580,SUP-003,PRD-014,Raw Materials,Sea,Clear,1288.3,0.833,On Time,On Time,36.59,Medium Risk,Random Forest
+SIM-02835,SUP-011,PRD-019,Warehouse Gear,Road,Rain,955.6,0.742,Delayed,Delayed,50.03,Medium Risk,Random Forest
+SIM-01145,SUP-005,PRD-002,Electronics,Air,Rain,1504.5,0.749,On Time,On Time,48.12,Medium Risk,Random Forest
+SIM-01956,SUP-014,PRD-002,Electronics,Road,Clear,1363.5,0.864,Delayed,On Time,40.3,Medium Risk,Random Forest
+SIM-00712,SUP-016,PRD-007,Packaging,Rail,Clear,731.5,0.701,Delayed,On Time,45.64,Medium Risk,Random Forest
+SIM-02625,SUP-010,PRD-012,Hardware,Road,Clear,552.9,0.836,Delayed,On Time,33.18,Low Risk,Random Forest
+SIM-00329,SUP-016,PRD-013,Raw Materials,Road,Rain,980.7,0.648,Delayed,Delayed,67.92,High Risk,Random Forest
+SIM-01703,SUP-015,PRD-005,Packaging,Road,Fog,1372.5,0.855,Delayed,Delayed,82.37,High Risk,Random Forest
+SIM-01027,SUP-010,PRD-003,Electronics,Road,Rain,1235.8,0.91,On Time,Delayed,55.3,Medium Risk,Random Forest
+SIM-02591,SUP-017,PRD-018,Warehouse Gear,Road,Clear,387.0,0.792,Delayed,On Time,26.22,Low Risk,Random Forest
+SIM-02143,SUP-008,PRD-020,Safety,Road,Rain,1062.5,0.99,On Time,On Time,47.13,Medium Risk,Random Forest
+SIM-01586,SUP-006,PRD-010,Hardware,Air,Clear,1400.8,0.856,On Time,On Time,25.07,Low Risk,Random Forest
+SIM-02966,SUP-013,PRD-014,Raw Materials,Road,Clear,250.1,0.698,On Time,On Time,41.31,Medium Risk,Random Forest
+SIM-02549,SUP-011,PRD-014,Raw Materials,Road,Clear,1029.3,0.791,Delayed,Delayed,60.91,Medium Risk,Random Forest
+DB-PO-2026-0001-1,SUP-002,PRD-004,Packaging,Road,Rain,1007.1,0.89,Delayed,On Time,49.1,Medium Risk,Random Forest
+SIM-01271,SUP-003,PRD-019,Warehouse Gear,Road,Rain,1401.7,0.782,On Time,Delayed,75.01,High Risk,Random Forest
+SIM-03426,SUP-004,PRD-015,Raw Materials,Road,Rain,265.4,0.881,Delayed,On Time,49.52,Medium Risk,Random Forest
+SIM-02623,SUP-009,PRD-003,Electronics,Road,Clear,262.2,0.801,On Time,On Time,35.27,Medium Risk,Random Forest
+SIM-03231,SUP-004,PRD-004,Electronics,Road,Storm,487.3,0.927,Delayed,Delayed,62.49,Medium Risk,Random Forest
+SIM-01870,SUP-015,PRD-009,Hardware,Road,Clear,629.4,0.816,On Time,On Time,29.76,Low Risk,Random Forest
+SIM-00747,SUP-007,PRD-009,Hardware,Air,Clear,1812.3,0.673,Delayed,On Time,43.31,Medium Risk,Random Forest
+SIM-02792,SUP-012,PRD-014,Raw Materials,Rail,Fog,835.0,0.917,On Time,Delayed,71.56,High Risk,Random Forest
+SIM-02569,SUP-003,PRD-016,Raw Materials,Road,Clear,1038.0,0.775,On Time,On Time,43.51,Medium Risk,Random Forest
+SIM-02195,SUP-009,PRD-009,Hardware,Rail,Rain,1123.4,0.74,Delayed,Delayed,62.24,Medium Risk,Random Forest
+SIM-02304,SUP-013,PRD-002,Electronics,Road,Rain,638.4,0.696,On Time,Delayed,65.9,High Risk,Random Forest
+SIM-01391,SUP-015,PRD-017,Warehouse Gear,Air,Clear,1891.7,0.825,On Time,On Time,22.31,Low Risk,Random Forest
+SIM-00623,SUP-015,PRD-005,Packaging,Air,Rain,1534.1,0.808,Delayed,Delayed,56.87,Medium Risk,Random Forest
+SIM-03249,SUP-012,PRD-008,Packaging,Road,Storm,135.0,0.848,Delayed,Delayed,64.22,Medium Risk,Random Forest
+SIM-01510,SUP-001,PRD-016,Raw Materials,Road,Clear,229.3,0.928,On Time,On Time,26.41,Low Risk,Random Forest
+SIM-03386,SUP-014,PRD-015,Raw Materials,Rail,Clear,1606.8,0.908,On Time,On Time,48.77,Medium Risk,Random Forest
+SIM-01026,SUP-015,PRD-020,Safety,Road,Clear,1475.6,0.829,Delayed,On Time,34.63,Low Risk,Random Forest
+SIM-03344,SUP-002,PRD-016,Raw Materials,Road,Rain,965.7,0.876,Delayed,Delayed,52.75,Medium Risk,Random Forest
+SIM-02414,SUP-012,PRD-014,Raw Materials,Sea,Rain,1656.4,0.924,Delayed,Delayed,78.62,High Risk,Random Forest
+SIM-01877,SUP-006,PRD-019,Warehouse Gear,Road,Rain,1331.8,0.893,Delayed,Delayed,59.89,Medium Risk,Random Forest
+SIM-01808,SUP-002,PRD-011,Hardware,Road,Storm,914.0,0.958,Delayed,Delayed,68.6,High Risk,Random Forest
+SIM-01282,SUP-010,PRD-001,Electronics,Road,Storm,1062.7,0.941,Delayed,Delayed,67.57,High Risk,Random Forest
+SIM-02412,SUP-008,PRD-003,Electronics,Sea,Rain,1223.3,0.937,Delayed,Delayed,63.12,Medium Risk,Random Forest
+SIM-01025,SUP-011,PRD-005,Packaging,Road,Clear,1243.2,0.778,Delayed,On Time,46.16,Medium Risk,Random Forest
+SIM-03043,SUP-017,PRD-018,Warehouse Gear,Air,Rain,1022.2,0.75,Delayed,On Time,41.22,Medium Risk,Random Forest
+SIM-02058,SUP-018,PRD-002,Electronics,Rail,Clear,1505.2,0.821,On Time,On Time,36.61,Medium Risk,Random Forest
+SIM-01511,SUP-007,PRD-007,Packaging,Road,Rain,1329.3,0.709,Delayed,Delayed,76.65,High Risk,Random Forest
+SIM-01598,SUP-007,PRD-020,Safety,Sea,Storm,2363.6,0.644,Delayed,Delayed,84.88,High Risk,Random Forest
+SIM-00779,SUP-001,PRD-008,Packaging,Road,Clear,1150.9,0.928,On Time,On Time,37.28,Medium Risk,Random Forest
+SIM-00581,SUP-010,PRD-015,Raw Materials,Road,Clear,1166.5,0.891,On Time,On Time,37.78,Medium Risk,Random Forest
+SIM-01635,SUP-017,PRD-017,Warehouse Gear,Road,Clear,986.5,0.78,On Time,On Time,45.76,Medium Risk,Random Forest
+SIM-02670,SUP-015,PRD-017,Warehouse Gear,Rail,Storm,1457.9,0.876,Delayed,Delayed,71.1,High Risk,Random Forest
+SIM-02744,SUP-008,PRD-014,Raw Materials,Road,Fog,1000.5,0.917,On Time,Delayed,76.86,High Risk,Random Forest
+SIM-02636,SUP-015,PRD-019,Warehouse Gear,Road,Storm,883.0,0.848,Delayed,Delayed,70.84,High Risk,Random Forest
+SIM-02194,SUP-002,PRD-002,Electronics,Sea,Clear,1340.5,0.932,On Time,On Time,24.57,Low Risk,Random Forest
+SIM-02437,SUP-017,PRD-013,Raw Materials,Road,Clear,693.7,0.831,Delayed,On Time,24.53,Low Risk,Random Forest
+SIM-02291,SUP-007,PRD-009,Hardware,Road,Clear,767.7,0.699,Delayed,On Time,43.44,Medium Risk,Random Forest
+SIM-00774,SUP-001,PRD-006,Packaging,Air,Clear,2031.7,0.922,Delayed,On Time,37.1,Medium Risk,Random Forest
+SIM-03205,SUP-016,PRD-011,Hardware,Road,Fog,1623.8,0.628,Delayed,Delayed,82.03,High Risk,Random Forest
+SIM-02913,SUP-017,PRD-013,Raw Materials,Air,Fog,1268.2,0.803,On Time,Delayed,58.96,Medium Risk,Random Forest
+SIM-02652,SUP-009,PRD-017,Warehouse Gear,Sea,Clear,828.7,0.786,Delayed,On Time,28.71,Low Risk,Random Forest
+SIM-02432,SUP-016,PRD-004,Electronics,Road,Clear,943.7,0.649,On Time,Delayed,61.75,Medium Risk,Random Forest
+SIM-02454,SUP-012,PRD-014,Raw Materials,Road,Clear,953.8,0.929,Delayed,On Time,31.78,Low Risk,Random Forest
+SIM-01363,SUP-018,PRD-016,Raw Materials,Rail,Fog,1531.4,0.881,Delayed,Delayed,71.44,High Risk,Random Forest
+SIM-02017,SUP-015,PRD-020,Safety,Air,Clear,1957.8,0.804,On Time,On Time,35.99,Medium Risk,Random Forest
+SIM-00209,SUP-007,PRD-006,Packaging,Road,Fog,969.4,0.708,Delayed,Delayed,72.65,High Risk,Random Forest
+SIM-03376,SUP-018,PRD-005,Packaging,Road,Clear,337.7,0.882,On Time,On Time,33.06,Low Risk,Random Forest
+SIM-00761,SUP-004,PRD-015,Raw Materials,Road,Clear,147.8,0.933,On Time,On Time,30.31,Low Risk,Random Forest
+SIM-00096,SUP-001,PRD-019,Warehouse Gear,Rail,Clear,751.0,0.944,Delayed,On Time,21.32,Low Risk,Random Forest
+SIM-00003,SUP-003,PRD-016,Raw Materials,Road,Clear,129.6,0.8,On Time,On Time,30.11,Low Risk,Random Forest
+SIM-02072,SUP-001,PRD-003,Electronics,Air,Fog,1770.2,0.99,Delayed,Delayed,56.47,Medium Risk,Random Forest
+SIM-01899,SUP-018,PRD-015,Raw Materials,Road,Rain,1285.5,0.895,Delayed,Delayed,62.44,Medium Risk,Random Forest
+SIM-00409,SUP-001,PRD-013,Raw Materials,Air,Clear,755.7,0.958,On Time,On Time,19.14,Low Risk,Random Forest
+SIM-00627,SUP-015,PRD-001,Electronics,Air,Clear,1774.0,0.831,On Time,On Time,27.08,Low Risk,Random Forest
+SIM-03309,SUP-018,PRD-004,Electronics,Road,Clear,352.7,0.82,On Time,On Time,27.65,Low Risk,Random Forest
+SIM-00866,SUP-002,PRD-002,Electronics,Rail,Rain,1128.9,0.908,On Time,On Time,42.95,Medium Risk,Random Forest
+DB-PO-2026-0007-8,SUP-004,PRD-004,Packaging,Road,Clear,629.6,0.91,On Time,On Time,22.43,Low Risk,Random Forest
+SIM-00645,SUP-008,PRD-006,Packaging,Road,Rain,417.7,0.933,Delayed,Delayed,55.57,Medium Risk,Random Forest
+SIM-00996,SUP-015,PRD-003,Electronics,Rail,Storm,1382.9,0.853,Delayed,Delayed,75.47,High Risk,Random Forest
+SIM-03166,SUP-014,PRD-011,Hardware,Road,Rain,1518.5,0.886,On Time,Delayed,75.0,High Risk,Random Forest
+SIM-02986,SUP-005,PRD-002,Electronics,Rail,Clear,1255.6,0.778,On Time,On Time,37.14,Medium Risk,Random Forest
+SIM-03281,SUP-013,PRD-016,Raw Materials,Road,Clear,282.9,0.713,On Time,On Time,35.25,Medium Risk,Random Forest
+SIM-00909,SUP-018,PRD-011,Hardware,Road,Clear,1349.8,0.892,On Time,On Time,40.91,Medium Risk,Random Forest
+SIM-01191,SUP-007,PRD-013,Raw Materials,Rail,Clear,441.4,0.678,Delayed,On Time,47.0,Medium Risk,Random Forest
+SIM-01471,SUP-008,PRD-020,Safety,Air,Storm,1834.3,0.954,On Time,Delayed,69.76,High Risk,Random Forest
+SIM-00293,SUP-004,PRD-012,Hardware,Rail,Clear,955.4,0.929,On Time,On Time,22.71,Low Risk,Random Forest
+SIM-01716,SUP-005,PRD-002,Electronics,Sea,Clear,2522.6,0.749,On Time,Delayed,61.16,Medium Risk,Random Forest
+SIM-00675,SUP-016,PRD-002,Electronics,Road,Rain,1506.7,0.631,Delayed,Delayed,80.8,High Risk,Random Forest
+SIM-00481,SUP-008,PRD-012,Hardware,Road,Clear,435.8,0.958,On Time,On Time,30.52,Low Risk,Random Forest
+SIM-02729,SUP-010,PRD-010,Hardware,Road,Clear,1229.6,0.857,On Time,Delayed,56.21,Medium Risk,Random Forest
+SIM-01242,SUP-009,PRD-013,Raw Materials,Rail,Rain,899.7,0.793,Delayed,Delayed,50.76,Medium Risk,Random Forest
+SIM-00553,SUP-009,PRD-017,Warehouse Gear,Road,Rain,647.3,0.761,On Time,On Time,47.85,Medium Risk,Random Forest
+SIM-02862,SUP-015,PRD-001,Electronics,Road,Clear,1131.5,0.803,Delayed,On Time,43.22,Medium Risk,Random Forest
+SIM-02149,SUP-006,PRD-002,Electronics,Road,Clear,136.7,0.847,On Time,On Time,33.89,Low Risk,Random Forest
+SIM-00833,SUP-009,PRD-004,Electronics,Road,Rain,284.0,0.802,Delayed,Delayed,53.94,Medium Risk,Random Forest
+SIM-03460,SUP-006,PRD-009,Hardware,Road,Clear,1019.8,0.858,Delayed,On Time,38.08,Medium Risk,Random Forest
+SIM-03294,SUP-014,PRD-005,Packaging,Road,Clear,1392.8,0.915,On Time,On Time,44.2,Medium Risk,Random Forest
+SIM-02316,SUP-016,PRD-011,Hardware,Sea,Storm,1274.9,0.672,On Time,Delayed,91.23,High Risk,Random Forest
+SIM-02360,SUP-012,PRD-018,Warehouse Gear,Rail,Storm,1249.6,0.894,Delayed,Delayed,70.95,High Risk,Random Forest
+SIM-02851,SUP-011,PRD-018,Warehouse Gear,Road,Fog,629.6,0.785,Delayed,Delayed,65.12,High Risk,Random Forest
+SIM-00572,SUP-006,PRD-002,Electronics,Rail,Clear,1501.0,0.883,Delayed,On Time,26.8,Low Risk,Random Forest
+SIM-00179,SUP-015,PRD-017,Warehouse Gear,Air,Clear,750.8,0.801,On Time,On Time,25.22,Low Risk,Random Forest
+SIM-03051,SUP-008,PRD-003,Electronics,Road,Clear,787.4,0.972,On Time,On Time,26.1,Low Risk,Random Forest
+SIM-02380,SUP-008,PRD-009,Hardware,Road,Clear,1422.2,0.99,On Time,On Time,39.67,Medium Risk,Random Forest
+SIM-01297,SUP-008,PRD-017,Warehouse Gear,Road,Clear,978.1,0.933,Delayed,On Time,27.92,Low Risk,Random Forest
+SIM-01649,SUP-015,PRD-012,Hardware,Road,Clear,1461.7,0.848,Delayed,On Time,40.65,Medium Risk,Random Forest
+SIM-00899,SUP-003,PRD-005,Packaging,Road,Clear,1166.7,0.85,On Time,Delayed,58.13,Medium Risk,Random Forest
+SIM-02361,SUP-015,PRD-001,Electronics,Road,Clear,203.2,0.834,On Time,On Time,26.92,Low Risk,Random Forest
+SIM-02968,SUP-004,PRD-010,Hardware,Road,Clear,1592.7,0.901,On Time,On Time,35.99,Medium Risk,Random Forest
+SIM-00298,SUP-008,PRD-017,Warehouse Gear,Rail,Clear,218.2,0.966,On Time,On Time,22.71,Low Risk,Random Forest
+SIM-00012,SUP-013,PRD-007,Packaging,Rail,Clear,1057.4,0.717,On Time,On Time,38.39,Medium Risk,Random Forest
+SIM-02899,SUP-001,PRD-015,Raw Materials,Road,Storm,1387.1,0.922,Delayed,Delayed,77.06,High Risk,Random Forest
+SIM-01197,SUP-007,PRD-017,Warehouse Gear,Road,Clear,179.3,0.664,Delayed,On Time,43.9,Medium Risk,Random Forest
+SIM-00185,SUP-008,PRD-013,Raw Materials,Road,Fog,855.3,0.963,On Time,Delayed,63.56,Medium Risk,Random Forest
+SIM-01338,SUP-017,PRD-017,Warehouse Gear,Road,Fog,691.5,0.831,On Time,Delayed,61.75,Medium Risk,Random Forest
+SIM-01873,SUP-005,PRD-005,Packaging,Road,Clear,567.4,0.711,On Time,On Time,30.45,Low Risk,Random Forest
+SIM-03185,SUP-016,PRD-007,Packaging,Road,Storm,575.9,0.715,Delayed,Delayed,74.95,High Risk,Random Forest
+SIM-00400,SUP-016,PRD-010,Hardware,Air,Clear,1346.0,0.602,On Time,On Time,42.58,Medium Risk,Random Forest
+SIM-00139,SUP-009,PRD-020,Safety,Road,Storm,1391.6,0.78,Delayed,Delayed,83.8,High Risk,Random Forest
+SIM-02131,SUP-007,PRD-003,Electronics,Rail,Rain,1425.6,0.648,Delayed,Delayed,74.42,High Risk,Random Forest
+SIM-01974,SUP-016,PRD-008,Packaging,Rail,Storm,184.1,0.662,Delayed,Delayed,71.88,High Risk,Random Forest
+SIM-03261,SUP-017,PRD-003,Electronics,Rail,Clear,1070.5,0.746,On Time,On Time,42.87,Medium Risk,Random Forest
+SIM-00768,SUP-012,PRD-008,Packaging,Road,Clear,988.8,0.903,On Time,On Time,37.59,Medium Risk,Random Forest
+SIM-01450,SUP-011,PRD-020,Safety,Sea,Clear,1818.9,0.793,Delayed,On Time,47.24,Medium Risk,Random Forest
+SIM-02823,SUP-018,PRD-011,Hardware,Rail,Clear,827.6,0.858,Delayed,Delayed,59.53,Medium Risk,Random Forest
+SIM-03491,SUP-002,PRD-019,Warehouse Gear,Road,Clear,1642.6,0.949,On Time,On Time,34.87,Low Risk,Random Forest
+SIM-02283,SUP-018,PRD-008,Packaging,Road,Fog,582.5,0.827,Delayed,Delayed,59.38,Medium Risk,Random Forest
+SIM-02774,SUP-013,PRD-003,Electronics,Road,Clear,936.6,0.738,On Time,On Time,40.3,Medium Risk,Random Forest
+SIM-03355,SUP-006,PRD-003,Electronics,Road,Rain,1480.8,0.834,Delayed,Delayed,61.97,Medium Risk,Random Forest
+SIM-00236,SUP-006,PRD-016,Raw Materials,Air,Clear,1233.7,0.918,On Time,On Time,29.11,Low Risk,Random Forest
+SIM-01231,SUP-003,PRD-002,Electronics,Sea,Clear,2536.0,0.823,On Time,Delayed,54.34,Medium Risk,Random Forest
+SIM-00692,SUP-005,PRD-004,Electronics,Road,Rain,972.5,0.738,Delayed,Delayed,54.79,Medium Risk,Random Forest
+SIM-00974,SUP-001,PRD-011,Hardware,Rail,Clear,779.7,0.935,Delayed,On Time,26.82,Low Risk,Random Forest
+SIM-02799,SUP-014,PRD-001,Electronics,Road,Rain,1173.2,0.9,Delayed,On Time,47.35,Medium Risk,Random Forest
+SIM-03086,SUP-001,PRD-014,Raw Materials,Road,Rain,651.3,0.963,On Time,On Time,43.17,Medium Risk,Random Forest
+SIM-01258,SUP-008,PRD-019,Warehouse Gear,Road,Rain,312.0,0.921,On Time,On Time,40.57,Medium Risk,Random Forest
+SIM-01973,SUP-016,PRD-007,Packaging,Rail,Clear,478.8,0.667,Delayed,Delayed,53.71,Medium Risk,Random Forest
+SIM-03366,SUP-012,PRD-007,Packaging,Air,Rain,1081.0,0.906,Delayed,On Time,43.24,Medium Risk,Random Forest
+SIM-03082,SUP-015,PRD-005,Packaging,Air,Rain,1784.7,0.862,On Time,Delayed,50.72,Medium Risk,Random Forest
+SIM-01092,SUP-010,PRD-010,Hardware,Road,Clear,669.7,0.844,On Time,On Time,28.76,Low Risk,Random Forest
+SIM-01871,SUP-007,PRD-019,Warehouse Gear,Road,Clear,417.2,0.67,Delayed,On Time,41.52,Medium Risk,Random Forest
+SIM-00080,SUP-016,PRD-001,Electronics,Rail,Rain,564.3,0.596,Delayed,Delayed,69.33,High Risk,Random Forest
+SIM-01514,SUP-002,PRD-012,Hardware,Rail,Storm,797.4,0.844,Delayed,Delayed,75.62,High Risk,Random Forest
+SIM-00784,SUP-009,PRD-005,Packaging,Road,Clear,1319.4,0.797,Delayed,On Time,46.08,Medium Risk,Random Forest
+SIM-02952,SUP-015,PRD-011,Hardware,Air,Clear,1277.2,0.819,On Time,On Time,32.13,Low Risk,Random Forest
+SIM-00887,SUP-005,PRD-019,Warehouse Gear,Road,Rain,1295.3,0.736,On Time,Delayed,66.77,High Risk,Random Forest
+SIM-02079,SUP-003,PRD-011,Hardware,Road,Rain,705.2,0.823,Delayed,On Time,47.75,Medium Risk,Random Forest
+SIM-02812,SUP-009,PRD-014,Raw Materials,Road,Storm,708.3,0.777,Delayed,Delayed,77.53,High Risk,Random Forest
+SIM-00467,SUP-017,PRD-007,Packaging,Rail,Clear,237.1,0.809,Delayed,Delayed,54.59,Medium Risk,Random Forest
+SIM-03098,SUP-004,PRD-017,Warehouse Gear,Air,Rain,414.2,0.933,On Time,On Time,47.06,Medium Risk,Random Forest
+SIM-02781,SUP-016,PRD-018,Warehouse Gear,Road,Clear,762.7,0.68,Delayed,On Time,49.12,Medium Risk,Random Forest
+SIM-01110,SUP-016,PRD-002,Electronics,Road,Fog,442.4,0.617,Delayed,Delayed,69.84,High Risk,Random Forest
+SIM-03110,SUP-007,PRD-002,Electronics,Rail,Rain,72.7,0.637,Delayed,Delayed,69.5,High Risk,Random Forest
+SIM-02362,SUP-001,PRD-011,Hardware,Road,Storm,84.8,0.955,Delayed,Delayed,70.31,High Risk,Random Forest
+SIM-01479,SUP-007,PRD-009,Hardware,Road,Fog,691.3,0.674,Delayed,Delayed,71.37,High Risk,Random Forest
+SIM-02129,SUP-010,PRD-017,Warehouse Gear,Rail,Fog,844.1,0.896,On Time,Delayed,57.16,Medium Risk,Random Forest
+SIM-02204,SUP-004,PRD-017,Warehouse Gear,Air,Rain,879.7,0.917,On Time,On Time,32.42,Low Risk,Random Forest
+SIM-01576,SUP-004,PRD-019,Warehouse Gear,Rail,Fog,1372.4,0.954,Delayed,Delayed,61.3,Medium Risk,Random Forest
+SIM-01773,SUP-010,PRD-014,Raw Materials,Road,Clear,568.3,0.925,On Time,On Time,21.55,Low Risk,Random Forest
+SIM-02002,SUP-008,PRD-010,Hardware,Sea,Clear,1314.5,0.925,On Time,On Time,49.72,Medium Risk,Random Forest
+SIM-02710,SUP-013,PRD-018,Warehouse Gear,Road,Clear,165.2,0.654,Delayed,Delayed,50.73,Medium Risk,Random Forest
+SIM-00294,SUP-015,PRD-010,Hardware,Sea,Clear,2392.7,0.82,Delayed,Delayed,68.58,High Risk,Random Forest
+SIM-00171,SUP-012,PRD-010,Hardware,Road,Rain,668.6,0.956,On Time,On Time,45.56,Medium Risk,Random Forest
+SIM-01302,SUP-013,PRD-020,Safety,Road,Clear,447.1,0.683,On Time,On Time,49.06,Medium Risk,Random Forest
+SIM-01045,SUP-015,PRD-005,Packaging,Road,Clear,749.7,0.791,On Time,On Time,28.51,Low Risk,Random Forest
+SIM-03365,SUP-006,PRD-019,Warehouse Gear,Road,Fog,1535.6,0.832,On Time,Delayed,66.19,High Risk,Random Forest
+SIM-01435,SUP-014,PRD-011,Hardware,Road,Clear,1480.6,0.885,Delayed,Delayed,53.16,Medium Risk,Random Forest
+SIM-02453,SUP-007,PRD-020,Safety,Road,Clear,959.6,0.669,On Time,Delayed,56.37,Medium Risk,Random Forest
+SIM-02607,SUP-009,PRD-004,Electronics,Road,Storm,1345.7,0.784,Delayed,Delayed,79.28,High Risk,Random Forest
+SIM-02739,SUP-016,PRD-005,Packaging,Road,Clear,1315.4,0.674,Delayed,Delayed,62.45,Medium Risk,Random Forest
+SIM-03308,SUP-016,PRD-003,Electronics,Rail,Clear,311.8,0.621,On Time,Delayed,52.66,Medium Risk,Random Forest
+SIM-02695,SUP-014,PRD-001,Electronics,Rail,Clear,746.2,0.894,On Time,On Time,19.59,Low Risk,Random Forest
+SIM-03385,SUP-018,PRD-013,Raw Materials,Rail,Clear,297.1,0.918,On Time,On Time,29.88,Low Risk,Random Forest
+SIM-00254,SUP-017,PRD-012,Hardware,Road,Clear,600.2,0.797,On Time,On Time,38.89,Medium Risk,Random Forest
+SIM-02342,SUP-013,PRD-020,Safety,Road,Clear,1391.8,0.696,On Time,Delayed,56.73,Medium Risk,Random Forest
+SIM-02709,SUP-006,PRD-008,Packaging,Road,Fog,834.3,0.927,On Time,Delayed,53.16,Medium Risk,Random Forest
+SIM-02736,SUP-006,PRD-008,Packaging,Road,Fog,531.7,0.851,Delayed,Delayed,78.93,High Risk,Random Forest
+SIM-02690,SUP-004,PRD-014,Raw Materials,Rail,Clear,638.3,0.9,On Time,On Time,21.63,Low Risk,Random Forest
+SIM-03452,SUP-006,PRD-012,Hardware,Road,Clear,416.9,0.829,On Time,On Time,47.93,Medium Risk,Random Forest
+SIM-02270,SUP-017,PRD-005,Packaging,Road,Rain,629.8,0.762,Delayed,Delayed,73.51,High Risk,Random Forest
+SIM-01414,SUP-016,PRD-011,Hardware,Air,Rain,939.9,0.634,Delayed,Delayed,63.18,Medium Risk,Random Forest
+SIM-01113,SUP-014,PRD-016,Raw Materials,Road,Clear,359.8,0.933,On Time,On Time,24.1,Low Risk,Random Forest
+SIM-00856,SUP-007,PRD-013,Raw Materials,Rail,Clear,473.4,0.663,Delayed,On Time,44.98,Medium Risk,Random Forest
+SIM-00395,SUP-014,PRD-002,Electronics,Sea,Rain,751.7,0.9,On Time,On Time,49.18,Medium Risk,Random Forest
+SIM-01283,SUP-016,PRD-016,Raw Materials,Road,Clear,1463.1,0.676,Delayed,Delayed,54.39,Medium Risk,Random Forest
+SIM-01925,SUP-010,PRD-004,Electronics,Sea,Rain,2603.6,0.874,On Time,Delayed,70.46,High Risk,Random Forest
+SIM-00390,SUP-001,PRD-009,Hardware,Rail,Clear,655.2,0.937,On Time,On Time,37.34,Medium Risk,Random Forest
+SIM-02012,SUP-008,PRD-001,Electronics,Sea,Rain,1518.2,0.984,On Time,Delayed,68.1,High Risk,Random Forest
+SIM-02713,SUP-018,PRD-012,Hardware,Rail,Clear,461.7,0.874,On Time,On Time,36.28,Medium Risk,Random Forest
+SIM-02497,SUP-016,PRD-012,Hardware,Air,Clear,1606.2,0.737,Delayed,On Time,44.92,Medium Risk,Random Forest
+SIM-02170,SUP-006,PRD-011,Hardware,Rail,Fog,1489.8,0.823,On Time,Delayed,73.49,High Risk,Random Forest
+SIM-02007,SUP-004,PRD-008,Packaging,Road,Storm,1148.4,0.889,On Time,Delayed,81.09,High Risk,Random Forest
+SIM-01756,SUP-006,PRD-004,Electronics,Road,Rain,716.1,0.816,Delayed,On Time,49.72,Medium Risk,Random Forest
+SIM-01693,SUP-008,PRD-020,Safety,Road,Rain,1500.4,0.957,On Time,Delayed,58.03,Medium Risk,Random Forest
+SIM-01737,SUP-011,PRD-001,Electronics,Air,Clear,1356.1,0.831,On Time,On Time,24.94,Low Risk,Random Forest
+SIM-01813,SUP-011,PRD-019,Warehouse Gear,Road,Fog,1407.7,0.814,Delayed,Delayed,81.88,High Risk,Random Forest
+SIM-03045,SUP-005,PRD-018,Warehouse Gear,Rail,Clear,860.3,0.744,On Time,On Time,29.6,Low Risk,Random Forest
+SIM-01196,SUP-010,PRD-007,Packaging,Sea,Clear,2485.4,0.833,Delayed,Delayed,55.31,Medium Risk,Random Forest
+SIM-02614,SUP-014,PRD-008,Packaging,Air,Clear,1522.3,0.866,On Time,On Time,26.72,Low Risk,Random Forest
+SIM-01029,SUP-002,PRD-001,Electronics,Air,Clear,1291.5,0.837,On Time,On Time,29.38,Low Risk,Random Forest
+SIM-02090,SUP-005,PRD-016,Raw Materials,Sea,Clear,1192.5,0.726,Delayed,On Time,43.94,Medium Risk,Random Forest
+SIM-02297,SUP-006,PRD-015,Raw Materials,Air,Rain,869.7,0.866,On Time,On Time,44.94,Medium Risk,Random Forest
+SIM-00818,SUP-004,PRD-014,Raw Materials,Road,Rain,398.4,0.971,Delayed,On Time,41.18,Medium Risk,Random Forest
+SIM-01909,SUP-016,PRD-015,Raw Materials,Air,Clear,1641.2,0.644,On Time,On Time,44.93,Medium Risk,Random Forest
+SIM-01581,SUP-009,PRD-019,Warehouse Gear,Sea,Fog,2270.8,0.75,Delayed,Delayed,77.03,High Risk,Random Forest
+SIM-01381,SUP-010,PRD-015,Raw Materials,Road,Clear,834.8,0.927,On Time,On Time,30.03,Low Risk,Random Forest
+SIM-01603,SUP-009,PRD-001,Electronics,Rail,Clear,177.8,0.781,On Time,On Time,35.48,Medium Risk,Random Forest
+SIM-01994,SUP-008,PRD-016,Raw Materials,Road,Rain,385.0,0.958,On Time,On Time,43.26,Medium Risk,Random Forest
+SIM-03130,SUP-015,PRD-018,Warehouse Gear,Road,Clear,964.4,0.794,Delayed,On Time,35.17,Medium Risk,Random Forest
+SIM-00600,SUP-010,PRD-004,Electronics,Air,Fog,1756.1,0.862,Delayed,Delayed,53.58,Medium Risk,Random Forest
+SIM-02240,SUP-014,PRD-014,Raw Materials,Road,Fog,215.4,0.957,Delayed,Delayed,61.22,Medium Risk,Random Forest
+DB-PO-2026-0010-12,SUP-007,PRD-007,Hardware,Road,Rain,1410.4,0.68,Delayed,Delayed,69.47,High Risk,Random Forest
+SIM-02576,SUP-008,PRD-004,Electronics,Rail,Clear,1016.0,0.956,Delayed,On Time,42.15,Medium Risk,Random Forest
+SIM-03102,SUP-013,PRD-003,Electronics,Road,Clear,1180.0,0.708,On Time,On Time,45.47,Medium Risk,Random Forest
+SIM-02912,SUP-006,PRD-011,Hardware,Rail,Clear,770.1,0.845,On Time,Delayed,56.88,Medium Risk,Random Forest
+SIM-01168,SUP-001,PRD-003,Electronics,Rail,Rain,146.4,0.955,Delayed,Delayed,67.59,High Risk,Random Forest
+SIM-01958,SUP-009,PRD-001,Electronics,Air,Rain,2159.4,0.767,Delayed,Delayed,51.92,Medium Risk,Random Forest
+SIM-02065,SUP-003,PRD-009,Hardware,Rail,Rain,1103.6,0.846,Delayed,Delayed,60.05,Medium Risk,Random Forest
+SIM-01117,SUP-006,PRD-012,Hardware,Road,Clear,1229.4,0.863,Delayed,On Time,49.37,Medium Risk,Random Forest
+SIM-03403,SUP-007,PRD-019,Warehouse Gear,Road,Clear,294.5,0.68,On Time,On Time,45.29,Medium Risk,Random Forest
+SIM-00221,SUP-003,PRD-012,Hardware,Sea,Clear,2519.6,0.84,On Time,Delayed,61.74,Medium Risk,Random Forest
+SIM-02259,SUP-005,PRD-017,Warehouse Gear,Road,Storm,1272.9,0.7,Delayed,Delayed,87.49,High Risk,Random Forest
+SIM-03223,SUP-006,PRD-012,Hardware,Air,Clear,1504.1,0.844,Delayed,On Time,32.58,Low Risk,Random Forest
+SIM-00396,SUP-003,PRD-019,Warehouse Gear,Rail,Clear,608.3,0.87,On Time,On Time,25.78,Low Risk,Random Forest
+SIM-01257,SUP-016,PRD-009,Hardware,Sea,Clear,1049.0,0.638,On Time,Delayed,63.72,Medium Risk,Random Forest
+SIM-00755,SUP-012,PRD-018,Warehouse Gear,Road,Clear,1465.3,0.914,On Time,On Time,31.38,Low Risk,Random Forest
+SIM-00986,SUP-006,PRD-008,Packaging,Road,Fog,1249.8,0.909,Delayed,Delayed,77.52,High Risk,Random Forest
+SIM-01024,SUP-015,PRD-019,Warehouse Gear,Road,Clear,812.3,0.877,On Time,On Time,32.18,Low Risk,Random Forest
+SIM-01347,SUP-012,PRD-012,Hardware,Air,Clear,1864.2,0.96,On Time,On Time,27.24,Low Risk,Random Forest
+SIM-00034,SUP-011,PRD-014,Raw Materials,Road,Storm,278.5,0.794,Delayed,Delayed,72.08,High Risk,Random Forest
+SIM-02687,SUP-016,PRD-012,Hardware,Road,Rain,1409.5,0.697,Delayed,Delayed,79.16,High Risk,Random Forest
+SIM-02357,SUP-009,PRD-006,Packaging,Road,Clear,326.7,0.761,On Time,On Time,30.02,Low Risk,Random Forest
+SIM-03347,SUP-018,PRD-019,Warehouse Gear,Sea,Clear,1712.0,0.847,On Time,On Time,31.56,Low Risk,Random Forest
+SIM-01296,SUP-004,PRD-013,Raw Materials,Road,Fog,663.4,0.949,On Time,Delayed,58.92,Medium Risk,Random Forest
+SIM-00401,SUP-015,PRD-004,Electronics,Sea,Clear,1843.3,0.831,Delayed,On Time,35.55,Medium Risk,Random Forest
+SIM-03464,SUP-011,PRD-010,Hardware,Air,Rain,626.0,0.824,Delayed,Delayed,59.03,Medium Risk,Random Forest
+SIM-02399,SUP-018,PRD-002,Electronics,Road,Storm,788.8,0.93,On Time,Delayed,74.85,High Risk,Random Forest
+SIM-01884,SUP-005,PRD-008,Packaging,Road,Rain,1306.5,0.703,Delayed,Delayed,74.69,High Risk,Random Forest
+SIM-00605,SUP-014,PRD-005,Packaging,Air,Fog,1525.0,0.906,Delayed,Delayed,62.46,Medium Risk,Random Forest
+SIM-00027,SUP-006,PRD-007,Packaging,Road,Clear,93.6,0.853,On Time,Delayed,53.14,Medium Risk,Random Forest
+SIM-02579,SUP-004,PRD-007,Packaging,Road,Clear,1268.2,0.877,On Time,On Time,40.15,Medium Risk,Random Forest
+SIM-01861,SUP-006,PRD-017,Warehouse Gear,Road,Clear,894.5,0.836,Delayed,On Time,29.28,Low Risk,Random Forest
+SIM-00459,SUP-008,PRD-019,Warehouse Gear,Rail,Clear,396.0,0.957,On Time,On Time,23.41,Low Risk,Random Forest
+SIM-02517,SUP-005,PRD-020,Safety,Sea,Clear,1824.8,0.787,Delayed,On Time,43.48,Medium Risk,Random Forest
+SIM-02821,SUP-016,PRD-002,Electronics,Road,Rain,1143.7,0.662,Delayed,Delayed,75.34,High Risk,Random Forest
+SIM-03270,SUP-010,PRD-020,Safety,Road,Rain,1298.1,0.822,Delayed,Delayed,66.91,High Risk,Random Forest
+SIM-03357,SUP-010,PRD-016,Raw Materials,Road,Rain,1193.5,0.927,On Time,Delayed,55.22,Medium Risk,Random Forest
+SIM-00376,SUP-006,PRD-006,Packaging,Road,Clear,152.9,0.876,On Time,On Time,26.92,Low Risk,Random Forest
+SIM-00248,SUP-006,PRD-002,Electronics,Road,Clear,228.1,0.863,On Time,On Time,29.36,Low Risk,Random Forest
+SIM-00032,SUP-011,PRD-005,Packaging,Rail,Clear,1568.7,0.754,On Time,Delayed,56.21,Medium Risk,Random Forest
+SIM-00570,SUP-001,PRD-002,Electronics,Sea,Fog,726.8,0.904,On Time,Delayed,65.97,High Risk,Random Forest
+SIM-03395,SUP-005,PRD-014,Raw Materials,Road,Storm,701.8,0.803,Delayed,Delayed,76.85,High Risk,Random Forest
+SIM-02795,SUP-005,PRD-008,Packaging,Rail,Clear,1537.6,0.762,Delayed,Delayed,52.17,Medium Risk,Random Forest
+SIM-00989,SUP-016,PRD-018,Warehouse Gear,Road,Clear,957.2,0.691,Delayed,Delayed,55.17,Medium Risk,Random Forest
+SIM-00625,SUP-006,PRD-008,Packaging,Road,Clear,1467.0,0.869,Delayed,Delayed,58.47,Medium Risk,Random Forest
+SIM-00786,SUP-016,PRD-012,Hardware,Road,Clear,256.7,0.628,On Time,Delayed,54.52,Medium Risk,Random Forest
+SIM-01504,SUP-014,PRD-013,Raw Materials,Air,Clear,1883.1,0.867,On Time,On Time,25.03,Low Risk,Random Forest
+SIM-02171,SUP-013,PRD-017,Warehouse Gear,Air,Clear,1008.2,0.679,On Time,On Time,49.6,Medium Risk,Random Forest
+SIM-02776,SUP-016,PRD-001,Electronics,Air,Storm,2109.2,0.649,Delayed,Delayed,74.49,High Risk,Random Forest
+SIM-02038,SUP-017,PRD-016,Raw Materials,Air,Rain,1996.6,0.866,On Time,Delayed,60.87,Medium Risk,Random Forest
+SIM-00979,SUP-004,PRD-002,Electronics,Rail,Clear,1597.4,0.927,Delayed,On Time,29.51,Low Risk,Random Forest
+SIM-03484,SUP-007,PRD-009,Hardware,Road,Rain,169.7,0.652,Delayed,Delayed,64.77,Medium Risk,Random Forest
+SIM-02703,SUP-011,PRD-013,Raw Materials,Rail,Rain,1607.1,0.789,Delayed,Delayed,72.99,High Risk,Random Forest
+SIM-02647,SUP-007,PRD-006,Packaging,Air,Clear,984.4,0.643,On Time,On Time,44.98,Medium Risk,Random Forest
+SIM-01409,SUP-015,PRD-007,Packaging,Sea,Fog,1853.7,0.79,Delayed,Delayed,80.47,High Risk,Random Forest
+SIM-00538,SUP-015,PRD-014,Raw Materials,Road,Clear,784.3,0.855,On Time,On Time,26.14,Low Risk,Random Forest
+SIM-02243,SUP-012,PRD-010,Hardware,Rail,Clear,253.9,0.925,On Time,On Time,23.22,Low Risk,Random Forest
+SIM-02873,SUP-009,PRD-011,Hardware,Road,Fog,824.8,0.77,Delayed,Delayed,68.94,High Risk,Random Forest
+SIM-00929,SUP-002,PRD-005,Packaging,Sea,Clear,2013.4,0.854,On Time,Delayed,61.86,Medium Risk,Random Forest
+SIM-02588,SUP-003,PRD-006,Packaging,Rail,Rain,542.1,0.826,On Time,Delayed,56.8,Medium Risk,Random Forest
+SIM-01166,SUP-003,PRD-017,Warehouse Gear,Rail,Clear,1246.6,0.761,Delayed,On Time,36.75,Medium Risk,Random Forest
+SIM-00741,SUP-009,PRD-005,Packaging,Road,Clear,849.3,0.771,Delayed,Delayed,66.93,High Risk,Random Forest
+SIM-01158,SUP-012,PRD-004,Electronics,Road,Clear,891.1,0.956,On Time,On Time,26.38,Low Risk,Random Forest
+SIM-01171,SUP-005,PRD-017,Warehouse Gear,Rail,Rain,734.9,0.75,Delayed,On Time,47.29,Medium Risk,Random Forest
+SIM-00789,SUP-014,PRD-020,Safety,Rail,Storm,358.3,0.873,Delayed,Delayed,72.82,High Risk,Random Forest
+SIM-01254,SUP-015,PRD-008,Packaging,Rail,Clear,1025.8,0.879,On Time,On Time,27.05,Low Risk,Random Forest
+SIM-02655,SUP-009,PRD-016,Raw Materials,Road,Rain,331.9,0.726,On Time,Delayed,61.08,Medium Risk,Random Forest
+SIM-00946,SUP-017,PRD-008,Packaging,Rail,Storm,628.8,0.768,Delayed,Delayed,63.07,Medium Risk,Random Forest
+SIM-03087,SUP-008,PRD-013,Raw Materials,Rail,Clear,995.1,0.99,On Time,On Time,25.61,Low Risk,Random Forest
+SIM-00987,SUP-001,PRD-019,Warehouse Gear,Rail,Fog,1102.3,0.977,On Time,Delayed,54.18,Medium Risk,Random Forest
+SIM-02175,SUP-008,PRD-007,Packaging,Road,Rain,244.6,0.973,On Time,On Time,45.47,Medium Risk,Random Forest
+SIM-02426,SUP-008,PRD-019,Warehouse Gear,Road,Clear,1167.1,0.964,Delayed,On Time,31.28,Low Risk,Random Forest
+SIM-01621,SUP-001,PRD-017,Warehouse Gear,Road,Clear,1045.4,0.959,On Time,On Time,31.78,Low Risk,Random Forest
+SIM-01669,SUP-012,PRD-011,Hardware,Rail,Storm,1405.5,0.931,On Time,Delayed,72.67,High Risk,Random Forest
+SIM-00610,SUP-005,PRD-017,Warehouse Gear,Road,Rain,194.9,0.728,Delayed,Delayed,53.75,Medium Risk,Random Forest
+SIM-01359,SUP-018,PRD-001,Electronics,Road,Clear,1418.5,0.933,Delayed,On Time,25.29,Low Risk,Random Forest
+SIM-01841,SUP-008,PRD-013,Raw Materials,Road,Fog,887.1,0.899,Delayed,Delayed,67.97,High Risk,Random Forest
+SIM-01036,SUP-009,PRD-014,Raw Materials,Road,Rain,1016.4,0.795,Delayed,Delayed,58.96,Medium Risk,Random Forest
+SIM-01883,SUP-013,PRD-015,Raw Materials,Road,Clear,854.7,0.737,On Time,On Time,38.64,Medium Risk,Random Forest
+SIM-02082,SUP-013,PRD-001,Electronics,Road,Clear,949.8,0.699,On Time,On Time,48.21,Medium Risk,Random Forest
+SIM-02136,SUP-015,PRD-009,Hardware,Road,Fog,984.1,0.813,Delayed,Delayed,73.95,High Risk,Random Forest
+DB-PO-2026-0009-11,SUP-007,PRD-009,Hardware,Road,Clear,1115.4,0.68,Delayed,Delayed,58.03,Medium Risk,Random Forest
+SIM-03322,SUP-018,PRD-013,Raw Materials,Road,Rain,1152.8,0.838,Delayed,Delayed,57.55,Medium Risk,Random Forest
+SIM-03289,SUP-009,PRD-009,Hardware,Air,Clear,497.9,0.814,On Time,Delayed,51.71,Medium Risk,Random Forest
+SIM-03334,SUP-018,PRD-018,Warehouse Gear,Road,Storm,924.4,0.851,Delayed,Delayed,75.87,High Risk,Random Forest
+SIM-02438,SUP-007,PRD-019,Warehouse Gear,Road,Clear,321.8,0.654,On Time,On Time,45.91,Medium Risk,Random Forest
+SIM-00044,SUP-015,PRD-017,Warehouse Gear,Rail,Fog,306.8,0.838,Delayed,Delayed,54.97,Medium Risk,Random Forest
+SIM-02719,SUP-006,PRD-009,Hardware,Rail,Storm,443.4,0.899,Delayed,Delayed,68.88,High Risk,Random Forest
+SIM-00199,SUP-009,PRD-019,Warehouse Gear,Road,Rain,600.2,0.773,Delayed,Delayed,53.42,Medium Risk,Random Forest
+SIM-01775,SUP-010,PRD-006,Packaging,Road,Clear,1271.0,0.876,On Time,On Time,42.8,Medium Risk,Random Forest
+SIM-00750,SUP-014,PRD-013,Raw Materials,Rail,Rain,874.8,0.94,On Time,On Time,49.91,Medium Risk,Random Forest
+SIM-00264,SUP-004,PRD-009,Hardware,Rail,Rain,974.0,0.881,Delayed,Delayed,53.56,Medium Risk,Random Forest
+SIM-02277,SUP-004,PRD-014,Raw Materials,Rail,Clear,806.9,0.891,On Time,On Time,26.44,Low Risk,Random Forest
+SIM-03189,SUP-005,PRD-005,Packaging,Rail,Clear,1145.9,0.724,On Time,On Time,32.92,Low Risk,Random Forest
+SIM-02047,SUP-004,PRD-004,Electronics,Road,Clear,384.6,0.886,On Time,On Time,23.29,Low Risk,Random Forest
+SIM-01498,SUP-008,PRD-001,Electronics,Rail,Fog,1185.0,0.886,Delayed,Delayed,55.29,Medium Risk,Random Forest
+SIM-02001,SUP-011,PRD-018,Warehouse Gear,Road,Clear,93.1,0.811,On Time,On Time,23.43,Low Risk,Random Forest
